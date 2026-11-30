@@ -39,16 +39,21 @@ def _add_rel(html):
 
 
 def _fix_anchor(tag, attrs):
-    m = re.search(r'rel="([^"]*)"', attrs)
+    """给单个 <a ...> 补 rel。
+
+    `attrs` 为空（`<a href="...">` 之后没有别的属性）时**不能**用 `tag.replace(attrs, ...)`：
+    `replace('', x, 1)` 会把 x 插到字符串第 0 位，也就是 `<a` 之前，属性变成正文文字。
+    这正是 2026-11-30 首页「相关站点」一段满屏 `rel="noopener noreferrer"` 的成因，
+    且 on_post_build 每个语种各跑一遍，于是叠了五份。
+    """
+    m = re.search(r'\srel="([^"]*)"', attrs)
     if m:
         vals = m.group(1).split()
         for v in ('noopener', 'noreferrer'):
             if v not in vals:
                 vals.append(v)
-        new_attrs = attrs.replace('rel="%s"' % m.group(1), 'rel="%s"' % ' '.join(vals))
-    else:
-        new_attrs = attrs + ' rel="noopener noreferrer"'
-    return tag.replace(attrs, new_attrs, 1)
+        return tag.replace(m.group(0), ' rel="%s"' % ' '.join(vals), 1)
+    return re.sub(r'>$', ' rel="noopener noreferrer">', tag, count=1)
 
 
 def _fix_hant_bazi_links(html):
