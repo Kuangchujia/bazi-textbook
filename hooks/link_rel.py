@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
-"""r62 Q4-F：仅给首页「相关站点」段的外部链接补 rel="noopener noreferrer"。
+"""仅给首页「相关站点」段的外部链接补 rel="noopener noreferrer"。
 
-约束（照 ChatGPT r62 裁定）：
+约束：
 - 只处理该段的外部链接（http/https），不改链接地址、不改锚文本。
 - 不扩大到全站所有链接，不改内部链接。
 - 在 post-build 阶段改生成的 HTML，不动 Markdown 源（避免污染 llms-full.txt）。
@@ -52,7 +52,7 @@ def _fix_anchor(tag, attrs):
 
 
 def _fix_hant_bazi_links(html):
-    """r62 Q2：繁中教材页 62 条 /bazi/ 根相对链接改主站绝对地址 + rel。
+    """繁中教材页 /bazi/ 根相对链接改主站绝对地址 + rel。
 
     锚文本逐字不动、路径与主题不变、不新增/删除链接；仅改 href 与补 rel。
     """
