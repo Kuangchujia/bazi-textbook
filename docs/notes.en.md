@@ -75,7 +75,7 @@ This page gathers the notes by Kuang Chujia from the textbook in lesson order, w
 
 | Original location | Reading guide |
 |---|---|
-| [Outline of the lesson](textbook/L11.md#an-20) | The formula for following the lucky gods |
+| Outline of the lesson (no such section in the English version) | The formula for following the lucky gods |
 | [1. The images of the eating god and what it favours and avoid](textbook/L11.md#an-21) | For health, check the eating god first |
 | [5. Review of the lesson: the same substance × different combinations = different conclusions](textbook/L11.md#an-22) | Check the four lucky gods for yourself |
 
@@ -83,7 +83,7 @@ This page gathers the notes by Kuang Chujia from the textbook in lesson order, w
 
 | Original location | Reading guide |
 |---|---|
-| [Outline of the lesson](textbook/L12.md#an-23) | An unlucky god becomes a weapon only when controlled |
+| Outline of the lesson (no such section in the English version) | An unlucky god becomes a weapon only when controlled |
 | [1. The images of the wounding officer and what it favours and avoid](textbook/L12.md#an-24) | For the wounding officer, first see who stands beside it |
 | [2. The images of prosperity and blade and what they favour and avoid](textbook/L12.md#an-25) | Three questions when prosperity or blade appears |
 | [3. The images of seven killings and what they favour and avoid](textbook/L12.md#an-26) | Seven killings with or without control |
