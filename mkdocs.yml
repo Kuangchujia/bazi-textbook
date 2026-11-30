@@ -137,6 +137,7 @@ plugins:
 
 # 构建期注入逐页 description，避免改写受 SHA256 冻结的正文文件。
 hooks:
+  - hooks/md_fix.py
   - hooks/page_meta.py
   - hooks/link_rel.py
 

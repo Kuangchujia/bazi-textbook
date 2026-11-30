@@ -2,4 +2,6 @@ site/
 __pycache__/
 *.pyc
 _build_test/
+_build_audit/
 _i18n_work/
+i18n_build.log
