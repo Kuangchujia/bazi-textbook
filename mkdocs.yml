@@ -141,6 +141,9 @@ plugins:
 
 # 构建期注入逐页 description，避免改写受 SHA256 冻结的正文文件。
 hooks:
+  # 顺序有讲究：anyu_anchor 必须在 md_fix 之前——它按源文件原文的指纹定位，
+  # md_fix 会改动标点旁空格，跑在前面会让指纹对不上。
+  - hooks/anyu_anchor.py
   - hooks/md_fix.py
   - hooks/page_meta.py
   - hooks/link_rel.py
