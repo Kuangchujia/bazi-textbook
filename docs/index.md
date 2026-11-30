@@ -15,7 +15,7 @@
 |---|---|
 | 正式书名 | 四柱八字基础教材 |
 | 作者 | 嘉言一得（邝楚嘉） |
-| 版本 | v1.0.0 |
+| 版本 | v1.1.0 |
 | 发布日期 | 2026-11-26 |
 | DOI | [10.5281/zenodo.24549949](https://doi.org/10.5281/zenodo.24549949) |
 | 源文件与版本记录 | [github.com/Kuangchujia/bazi-textbook](https://github.com/Kuangchujia/bazi-textbook) |
@@ -23,7 +23,7 @@
 
 引用格式：
 
-> Kuang, C. (2026). 四柱八字基础教材 (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24549949
+> Kuang, C. (2026). 四柱八字基础教材 (Version 1.1.0). Zenodo. https://doi.org/10.5281/zenodo.24549949
 
 版本记录、引用细则与各层许可的适用范围，见[版权与版本说明](rights.md)。
 
@@ -33,7 +33,7 @@
 - [练习题手册（无答案）](exercises/README.md)
 - [结构化附录·六十甲子](appendix-data/bazi-jiazi.csv)
 - [结构化附录·十神查法](appendix-data/bazi-shishen.csv)
-- [结构化附录·长生十二宫](appendix-data/bazi-changsheng.csv)
+- [结构化附录·长生十二宫](appendix-data/bazi-zhangsheng.csv)
 - [结构化附录·神煞查法](appendix-data/bazi-shensha.csv)
 - [关于嘉言一得](author.md)
 - [版权与版本说明](rights.md)

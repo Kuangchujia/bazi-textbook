@@ -11,7 +11,7 @@ description: "The version record, DOI and tiered licensing of the Foundation Tex
 |---|---|
 | Formal title | Foundation Textbook of the Four Pillars and Eight Characters |
 | Author | Jiayanyide (Kuang Chujia) |
-| Version | v1.0.0 |
+| Version | v1.1.0 |
 | Release date | 2026-11-26 |
 | DOI | [10.5281/zenodo.24549949](https://doi.org/10.5281/zenodo.24549949) |
 | Archive record | [zenodo.org/records/24549949](https://zenodo.org/records/24549949) |
@@ -47,7 +47,7 @@ When citing the textbook, please identify the layer cited according to the table
 
 ## Citation
 
-> Kuang, C. (2026). Foundation Textbook of the Four Pillars and Eight Characters (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24549949
+> Kuang, C. (2026). Foundation Textbook of the Four Pillars and Eight Characters (Version 1.1.0). Zenodo. https://doi.org/10.5281/zenodo.24549948
 
 Use the DOI above for the whole work; for a single lesson you may give the lesson number and the page address, for example:
 

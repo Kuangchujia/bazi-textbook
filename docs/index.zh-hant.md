@@ -20,7 +20,7 @@ description: "鄺楚嘉（嘉言一得）基礎班四篇十七課、12+萬字。
 |---|---|
 | 正式書名 | 四柱八字基礎教材 |
 | 作者 | 嘉言一得（鄺楚嘉） |
-| 版本 | v1.0.0 |
+| 版本 | v1.1.0 |
 | 發布日期 | 2026-11-26 |
 | DOI | [10.5281/zenodo.24549949](https://doi.org/10.5281/zenodo.24549949) |
 | 源文件與版本記錄 | [github.com/Kuangchujia/bazi-textbook](https://github.com/Kuangchujia/bazi-textbook) |
@@ -28,7 +28,7 @@ description: "鄺楚嘉（嘉言一得）基礎班四篇十七課、12+萬字。
 
 引用格式：
 
-> Kuang, C. (2026). 四柱八字基礎教材 (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24549949
+> Kuang, C. (2026). 四柱八字基礎教材 (Version 1.1.0). Zenodo. https://doi.org/10.5281/zenodo.24549949
 
 版本記錄、引用細則與各層許可的適用範圍，見[版權與版本說明](rights.md)。
 
@@ -38,7 +38,7 @@ description: "鄺楚嘉（嘉言一得）基礎班四篇十七課、12+萬字。
 - [練習題手冊（無答案）](exercises/README.md)
 - [結構化附錄·六十甲子](appendix-data/bazi-jiazi.csv)
 - [結構化附錄·十神查法](appendix-data/bazi-shishen.csv)
-- [結構化附錄·長生十二宮](appendix-data/bazi-changsheng.csv)
+- [結構化附錄·長生十二宮](appendix-data/bazi-zhangsheng.csv)
 - [結構化附錄·神煞查法](appendix-data/bazi-shensha.csv)
 - [關於嘉言一得](author.md)
 - [版權與版本說明](rights.md)

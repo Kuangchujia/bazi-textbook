@@ -20,7 +20,7 @@ description: "邝楚嘉(嘉言一得) 기초반 교재 원문의 단일 콘텐�
 |---|---|
 | 정식 서명 | 사주팔자 기초 교재 |
 | 저자 | 嘉言一得(邝楚嘉) |
-| 버전 | v1.0.0 |
+| 버전 | v1.1.0 |
 | 발행일 | 2026-11-26 |
 | DOI | [10.5281/zenodo.24549949](https://doi.org/10.5281/zenodo.24549949) |
 | 원본 파일과 버전 기록 | [github.com/Kuangchujia/bazi-textbook](https://github.com/Kuangchujia/bazi-textbook) |
@@ -28,7 +28,7 @@ description: "邝楚嘉(嘉言一得) 기초반 교재 원문의 단일 콘텐�
 
 인용 형식:
 
-> Kuang, C. (2026). 四柱八字基础教材 (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24549949
+> Kuang, C. (2026). 四柱八字基础教材 (Version 1.1.0). Zenodo. https://doi.org/10.5281/zenodo.24549949
 
 버전 기록, 인용 세칙, 각 계층 라이선스의 적용 범위는 [저작권과 버전 설명](rights.md)을 참조하세요.
 
@@ -38,7 +38,7 @@ description: "邝楚嘉(嘉言一得) 기초반 교재 원문의 단일 콘텐�
 - [연습 문제 책자(정답 없음)](exercises/README.md)
 - [구조화 부록·육십갑자](appendix-data/bazi-jiazi.csv)
 - [구조화 부록·십신 조회법](appendix-data/bazi-shishen.csv)
-- [구조화 부록·장생십이궁](appendix-data/bazi-changsheng.csv)
+- [구조화 부록·장생십이궁](appendix-data/bazi-zhangsheng.csv)
 - [구조화 부록·신살 조회법](appendix-data/bazi-shensha.csv)
 - [嘉言一得 소개](author.md)
 - [저작권과 버전 설명](rights.md)

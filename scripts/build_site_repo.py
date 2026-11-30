@@ -74,7 +74,7 @@ def build_csv(appendix):
         c = cells(tr)
         if len(c) == len(head):
             rows.append([i, c[0]] + c[1:] + ['L07', '第7课·十天干在十二宫中的状态'])
-    write_csv(os.path.join(appendix, 'bazi-changsheng.csv'),
+    write_csv(os.path.join(appendix, 'bazi-zhangsheng.csv'),
               ['id', 'name'] + head[1:] + ['source_lesson_id', 'source_reference'], rows)
 
     # 4 神煞查法（第 16 课，项目/内容表：只收名称与教材原文规则）
@@ -168,7 +168,7 @@ def main():
           '  - 练习:\n    - 说明: exercises/README.md\n    - 题目: exercises/exercises.md\n'
           '  - 附录数据:\n    - 六十甲子: appendix-data/bazi-jiazi.csv\n'
           '    - 十神查法: appendix-data/bazi-shishen.csv\n'
-          '    - 长生十二宫: appendix-data/bazi-changsheng.csv\n'
+          '    - 长生十二宫: appendix-data/bazi-zhangsheng.csv\n'
           '    - 神煞查法: appendix-data/bazi-shensha.csv\n')
     open(os.path.join(DST, 'mkdocs.yml'), 'w', encoding='utf-8', newline='\n').write(mk)
 

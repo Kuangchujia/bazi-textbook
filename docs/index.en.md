@@ -20,7 +20,7 @@ The whole book starts with yin and yang, the five phases and the stems and branc
 |---|---|
 | Formal title | Foundation Textbook of the Four Pillars and Eight Characters |
 | Author | Jiayanyide (Kuang Chujia) |
-| Version | v1.0.0 |
+| Version | v1.1.0 |
 | Release date | 2026-11-26 |
 | DOI | [10.5281/zenodo.24549949](https://doi.org/10.5281/zenodo.24549949) |
 | Source files and version record | [github.com/Kuangchujia/bazi-textbook](https://github.com/Kuangchujia/bazi-textbook) |
@@ -28,7 +28,7 @@ The whole book starts with yin and yang, the five phases and the stems and branc
 
 Citation format:
 
-> Kuang, C. (2026). Foundation Textbook of the Four Pillars and Eight Characters (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24549949
+> Kuang, C. (2026). Foundation Textbook of the Four Pillars and Eight Characters (Version 1.1.0). Zenodo. https://doi.org/10.5281/zenodo.24549949
 
 For the version record, citation details and the scope of each tier of licence, see [Rights and version notes](rights.md).
 
@@ -38,7 +38,7 @@ For the version record, citation details and the scope of each tier of licence, 
 - [Practice booklet (no answers)](exercises/README.md)
 - [Structured appendix · the sixty jiazi](appendix-data/bazi-jiazi.csv)
 - [Structured appendix · how to find the ten gods](appendix-data/bazi-shishen.csv)
-- [Structured appendix · the twelve stages of growth and decline](appendix-data/bazi-changsheng.csv)
+- [Structured appendix · the twelve stages of growth and decline](appendix-data/bazi-zhangsheng.csv)
 - [Structured appendix · how to find the spirits and stars](appendix-data/bazi-shensha.csv)
 - [About Jiayanyide](author.md)
 - [Rights and version notes](rights.md)

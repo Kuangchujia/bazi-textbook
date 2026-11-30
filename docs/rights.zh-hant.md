@@ -1,6 +1,6 @@
 ---
 lang: zh-hant
-description: "《四柱八字基礎教材》v1.0.0 的版本記錄、DOI 與分層授權：教材與練習 CC BY-NC-SA 4.0，附錄數據 CC BY 4.0，自編腳本 MIT。"
+description: "《四柱八字基礎教材》v1.1.0 的版本記錄、DOI 與分層授權：教材與練習 CC BY-NC-SA 4.0，附錄數據 CC BY 4.0，自編腳本 MIT。"
 ---
 
 # 版權與版本說明
@@ -11,7 +11,7 @@ description: "《四柱八字基礎教材》v1.0.0 的版本記錄、DOI 與分�
 |---|---|
 | 正式書名 | 四柱八字基礎教材 |
 | 作者 | 嘉言一得（鄺楚嘉） |
-| 版本 | v1.0.0 |
+| 版本 | v1.1.0 |
 | 發布日期 | 2026-11-26 |
 | DOI | [10.5281/zenodo.24549949](https://doi.org/10.5281/zenodo.24549949) |
 | 歸檔記錄 | [zenodo.org/records/24549949](https://zenodo.org/records/24549949) |
@@ -47,7 +47,7 @@ v1.0.0 歸檔時的逐件 SHA256 基線存於倉庫 `SHA256SUMS-v1.0.0.txt`；`S
 
 ## 引用
 
-> Kuang, C. (2026). 四柱八字基礎教材 (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24549949
+> Kuang, C. (2026). 四柱八字基礎教材 (Version 1.1.0). Zenodo. https://doi.org/10.5281/zenodo.24549948
 
 引用整體用上列 DOI；引用單課可註明課次與本頁地址，例如：
 

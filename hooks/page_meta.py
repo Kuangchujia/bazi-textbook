@@ -17,7 +17,7 @@ import os
 import re
 import subprocess
 
-VERSION = "1.0.0"
+VERSION = "1.1.0"
 PUBLISHED = "2026-11-26"          # v1.0.0 发布日；页面最后修订日另按 git 记录取值
 DOI = "https://doi.org/10.5281/zenodo.24549949"
 
@@ -286,7 +286,7 @@ def on_post_build(config):
     L = []
     L.append("# 四柱八字基础教材")
     L.append("")
-    L.append("> 邝楚嘉（嘉言一得）著，基础班四篇十七课、12+万字，2026 年 11 月发布 v1.0.0，"
+    L.append("> 邝楚嘉（嘉言一得）著，基础班四篇十七课、12+万字，2026 年 11 月发布，现行 v1.1.0，"
              "DOI 10.5281/zenodo.24549949。教材原文、无答案练习与结构化附录在此免费公开阅读。")
     L.append("")
     L.append("本站是《四柱八字基础教材》的单一内容源。正文为作者自撰，逐课原文未删改。"
@@ -311,7 +311,7 @@ def on_post_build(config):
     L.append("")
     L.append("- [六十甲子表 CSV](%sappendix-data/bazi-jiazi.csv): 六十甲子与纳音的对照数据。" % base)
     L.append("- [十神查法 CSV](%sappendix-data/bazi-shishen.csv): 日干对十天干取十神的对照表。" % base)
-    L.append("- [长生十二宫 CSV](%sappendix-data/bazi-changsheng.csv): 十天干在十二地支的长生状态。" % base)
+    L.append("- [长生十二宫 CSV](%sappendix-data/bazi-zhangsheng.csv): 十天干在十二地支的长生状态。" % base)
     L.append("- [神煞查法 CSV](%sappendix-data/bazi-shensha.csv): 常用神煞的起法对照。" % base)
     L.append("")
     L.append("## 方法论")

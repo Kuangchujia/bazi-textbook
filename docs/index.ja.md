@@ -20,7 +20,7 @@ description: "邝楚嘉（嘉言一得）の基礎班教材『四柱八字基礎
 |---|---|
 | 正式書名 | 四柱八字基礎教材 |
 | 作者 | 嘉言一得（邝楚嘉） |
-| 版本 | v1.0.0 |
+| 版本 | v1.1.0 |
 | 公開日 | 2026-11-26 |
 | DOI | [10.5281/zenodo.24549949](https://doi.org/10.5281/zenodo.24549949) |
 | ソースファイルと版本記録 | [github.com/Kuangchujia/bazi-textbook](https://github.com/Kuangchujia/bazi-textbook) |
@@ -28,7 +28,7 @@ description: "邝楚嘉（嘉言一得）の基礎班教材『四柱八字基礎
 
 引用形式：
 
-> Kuang, C. (2026). 四柱八字基础教材 (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24549949
+> Kuang, C. (2026). 四柱八字基础教材 (Version 1.1.0). Zenodo. https://doi.org/10.5281/zenodo.24549949
 
 版本記録、引用の細則、各層ライセンスの適用範囲は[版権と版本の説明](rights.md)を参照してください。
 
@@ -38,7 +38,7 @@ description: "邝楚嘉（嘉言一得）の基礎班教材『四柱八字基礎
 - [練習問題手帳（解答なし）](exercises/README.md)
 - [構造化付録・六十甲子](appendix-data/bazi-jiazi.csv)
 - [構造化付録・十神の調べ方](appendix-data/bazi-shishen.csv)
-- [構造化付録・長生十二宮](appendix-data/bazi-changsheng.csv)
+- [構造化付録・長生十二宮](appendix-data/bazi-zhangsheng.csv)
 - [構造化付録・神煞の調べ方](appendix-data/bazi-shensha.csv)
 - [嘉言一得について](author.md)
 - [版権と版本の説明](rights.md)

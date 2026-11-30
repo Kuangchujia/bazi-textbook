@@ -69,7 +69,7 @@ nav:
   - 附录数据:
     - 六十甲子: appendix-data/bazi-jiazi.csv
     - 十神查法: appendix-data/bazi-shishen.csv
-    - 长生十二宫: appendix-data/bazi-changsheng.csv
+    - 长生十二宫: appendix-data/bazi-zhangsheng.csv
     - 神煞查法: appendix-data/bazi-shensha.csv
   - 关于嘉言一得: author.md
   - 联系与勘误: contact.md
