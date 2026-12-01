@@ -44,7 +44,7 @@ Actual analysis looks at the structural relations of the whole chart while also 
 
 ## The textbook
 
-*Foundation Textbook of the Four Pillars and Eight Characters*, four parts, seventeen lessons, 120,000+ characters, is the result of organising more than twenty years of charting practice and more than ten years of teaching experience. Its main line is the author's own basic teaching system, with classical texts as supplements and further reading. Where classical passages are quoted, the book title is marked in the text; everything else is personal experience and teaching practice.
+*BaZi Foundation Textbook*, four parts, seventeen lessons, 120,000+ characters, is the result of organising more than twenty years of charting practice and more than ten years of teaching experience. Its main line is the author's own basic teaching system, with classical texts as supplements and further reading. Where classical passages are quoted, the book title is marked in the text; everything else is personal experience and teaching practice.
 
 ## Fields of specialisation
 

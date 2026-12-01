@@ -1,9 +1,9 @@
 ---
 lang: en
-description: "The reading and citation entry for the Foundation Textbook of the Four Pillars and Eight Characters, with its contents, version and reading boundaries."
+description: "The reading and citation entry for the BaZi Foundation Textbook, with its contents, version and reading boundaries."
 ---
 
-# Foundation Textbook of the Four Pillars and Eight Characters
+# BaZi Foundation Textbook
 
 Kuang Chujia (Jiayanyide), foundation course: four parts, seventeen lessons, 120,000+ characters. This is the single content source and online reading site for the original text of the foundation course. The advanced seminar, eighteen chapters and more than 240,000 characters, is arranged separately and is not in this repository.
 
@@ -18,7 +18,7 @@ The whole book starts with yin and yang, the five phases and the stems and branc
 
 | Item | Content |
 |---|---|
-| Formal title | Foundation Textbook of the Four Pillars and Eight Characters |
+| Formal title | BaZi Foundation Textbook |
 | Author | Jiayanyide (Kuang Chujia) |
 | Version | v1.1.0 |
 | Release date | 2026-11-26 |
@@ -28,7 +28,7 @@ The whole book starts with yin and yang, the five phases and the stems and branc
 
 Citation format:
 
-> Kuang, C. (2026). Foundation Textbook of the Four Pillars and Eight Characters (Version 1.1.0). Zenodo. https://doi.org/10.5281/zenodo.24549949
+> Kuang, C. (2026). BaZi Foundation Textbook (Version 1.1.0). Zenodo. https://doi.org/10.5281/zenodo.24549949
 
 For the version record, citation details and the scope of each tier of licence, see [Rights and version notes](rights.md).
 
@@ -46,7 +46,7 @@ For the version record, citation details and the scope of each tier of licence, 
 
 ## Related sites
 
-This site is the reading and citation entry for the *Foundation Textbook of the Four Pillars and Eight Characters*. There are three other sites, each with its own direction:
+This site is the reading and citation entry for the *BaZi Foundation Textbook*. There are three other sites, each with its own direction:
 
 - [Shushu site jiayanyide.com](https://jiayanyide.com/): the main site on the traditional arts by the same author. The seventeen lessons here are a laid-out reading edition; on the main site there is the complete original text of each lesson, worked examples and folded answers, as well as a [glossary of terms](https://jiayanyide.com/bazi/glossary/terms/) (entries on the four pillars, the ten gods, hidden stems, the useful god, chart patterns, and so on) and research by topic. For the original questions and further reading, go to the main site; to read the lessons in sequence, stay here.
 - [Chinese calendar and historical astronomy kuangchujia.com](https://kuangchujia.com/): the changeover of solar terms and the new year, the calculation of stem-branch day counts, and the textual research and data on the degrees of the twenty-eight mansions. Calendar research and this textbook are two separate systems; findings in one do not vouch for the other.

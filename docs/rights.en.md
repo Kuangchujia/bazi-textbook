@@ -1,6 +1,6 @@
 ---
 lang: en
-description: "The version record, DOI and tiered licensing of the Foundation Textbook of the Four Pillars and Eight Characters: textbook and exercises CC BY-NC-SA 4.0, appendix data CC BY 4.0, self-written scripts MIT."
+description: "The version record, DOI and tiered licensing of the BaZi Foundation Textbook: textbook and exercises CC BY-NC-SA 4.0, appendix data CC BY 4.0, self-written scripts MIT."
 ---
 
 # Rights and Version Notes
@@ -9,7 +9,7 @@ description: "The version record, DOI and tiered licensing of the Foundation Tex
 
 | Item | Content |
 |---|---|
-| Formal title | Foundation Textbook of the Four Pillars and Eight Characters |
+| Formal title | BaZi Foundation Textbook |
 | Author | Jiayanyide (Kuang Chujia) |
 | Version | v1.1.0 |
 | Release date | 2026-11-26 |
@@ -47,11 +47,11 @@ When citing the textbook, please identify the layer cited according to the table
 
 ## Citation
 
-> Kuang, C. (2026). Foundation Textbook of the Four Pillars and Eight Characters (Version 1.1.0). Zenodo. https://doi.org/10.5281/zenodo.24549948
+> Kuang, C. (2026). BaZi Foundation Textbook (Version 1.1.0). Zenodo. https://doi.org/10.5281/zenodo.24549948
 
 Use the DOI above for the whole work; for a single lesson you may give the lesson number and the page address, for example:
 
-> Jiayanyide. Foundation Textbook of the Four Pillars and Eight Characters: Lesson 8, Assigning the ten gods[EB/OL]. v1.0.0. (2026-11-26) [2026-11-26]. https://bazi-textbook.jiayanyide.com/textbook/L08/.
+> Jiayanyide. BaZi Foundation Textbook: Lesson 8, Assigning the ten gods[EB/OL]. v1.0.0. (2026-11-26) [2026-11-26]. https://bazi-textbook.jiayanyide.com/textbook/L08/.
 
 For formats other than Chinese, follow the citation text given on the Zenodo record page; whichever format you use, keep the DOI and the lesson number cited.
 

@@ -1,14 +1,14 @@
 ---
 lang: en
-title: "Foundation Textbook of the Four Pillars and Eight Characters, Seventeen Lessons · Practice Booklet (No Answers)"
-description: "All 63 practice questions from the seventeen lessons of the Foundation Textbook of the Four Pillars and Eight Characters, copied without answers."
+title: "BaZi Foundation Textbook, Seventeen Lessons · Practice Booklet (No Answers)"
+description: "All 63 practice questions from the seventeen lessons of the BaZi Foundation Textbook, copied without answers."
 ---
 
-# Foundation Textbook of the Four Pillars and Eight Characters, Seventeen Lessons · Practice Booklet (No Answers)
+# BaZi Foundation Textbook, Seventeen Lessons · Practice Booklet (No Answers)
 
 ## How to use this booklet
 
-This booklet copies the question texts of the "practice" sections on the seventeen public lesson pages of the *Foundation Textbook of the Four Pillars and Eight Characters*, lesson by lesson, without changing the words or composing new questions.
+This booklet copies the question texts of the "practice" sections on the seventeen public lesson pages of the *BaZi Foundation Textbook*, lesson by lesson, without changing the words or composing new questions.
 The folded answers originally in the textbook are not included at all; where the original question has no answer, this booklet supplies none.
 To check the source, follow the original address under each lesson heading.
 This site provides material for academic discussion only, not specific fortune-telling.
@@ -221,7 +221,7 @@ Original source: https://jiayanyide.com/bazi/basic/lesson-05/#sec-13
 
 ---
 
-## Lesson 6 · Setting Out the Eight Characters
+## Lesson 6 · Setting Out a Chart
 
 Original source: https://jiayanyide.com/bazi/basic/lesson-06/#sec-14
 
