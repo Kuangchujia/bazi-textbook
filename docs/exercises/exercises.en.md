@@ -216,7 +216,7 @@ Original source: https://jiayanyide.com/bazi/basic/lesson-05/#sec-13
 2. Write out the six opposing pairs from memory.
 3. Write out the four three-combination groups from memory, with their growth, peak and tomb store.
 4. Write out the four directional combinations from memory.
-5. In a chart, yin and shen clash; yin is the prosperity of the day master jia wood, shen the prosperity of the seven killings geng metal — what does this clash mean in terms of career?
+5. In a chart, yin and shen clash; yin is the prosperity of the Day Master jia wood, shen the prosperity of the seven killings geng metal — what does this clash mean in terms of career?
 6. In the si-you-chou three-combination metal group, why can si (fire) take part in combining into metal?
 
 ---
@@ -373,7 +373,7 @@ Corresponding textbook: L08
 Original section: Exercise 1: same and different attributes (original textbook heading)
 
 
-Question: Taking jia wood as the day master, which of the following heavenly stems has a "different" relation to jia wood?
+Question: Taking jia wood as the Day Master, which of the following heavenly stems has a "different" relation to jia wood?
 
 A. jia
 B. bing
@@ -386,7 +386,7 @@ Corresponding textbook: L08
 Original section: Exercise 2: identifying the ten gods (original textbook heading)
 
 
-Question: Taking jia wood as the day master, what ten god is geng metal?
+Question: Taking jia wood as the Day Master, what ten god is geng metal?
 
 A. direct officer
 B. seven killings
@@ -694,7 +694,7 @@ Corresponding textbook: L14
 Original section: Exercise 5: strong and weak body (original textbook heading)
 
 
-Question: A person's day master has its peak in the day branch (the day master is strong), but the eating and wounding gods and wealth are stronger than the day master. How should this be judged?
+Question: A person's Day Master has its peak in the day branch (the Day Master is strong), but the eating and wounding gods and wealth are stronger than the Day Master. How should this be judged?
 
 A. strong body
 B. weak body
@@ -707,7 +707,7 @@ Corresponding textbook: L14
 Original section: Exercise 6: combined judgement (original textbook heading)
 
 
-Question: A bing fire day master, born in the wu month, with si in the day branch, ding showing in the hour stem and zi in the year branch. Judge whether it is in season, rooted and has company, and finally whether the body is strong or weak.
+Question: A bing fire Day Master, born in the wu month, with si in the day branch, ding showing in the hour stem and zi in the year branch. Judge whether it is in season, rooted and has company, and finally whether the body is strong or weak.
 
 ---
 
@@ -773,7 +773,7 @@ Corresponding textbook: L15
 Original section: Exercise 5: combined judgement (original textbook heading)
 
 
-Question: A person's day master is at yang blade (peak) in the month command, but seven killings has three chief qi in the earthly branches, stronger than the day master. How should this be judged, and what should be used?
+Question: A person's Day Master is at yang blade (peak) in the month command, but seven killings has three chief qi in the earthly branches, stronger than the Day Master. How should this be judged, and what should be used?
 
 A. strong body, restrain it
 B. weak body, support it

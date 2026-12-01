@@ -11,7 +11,7 @@ BASE = "https://bazi-textbook.jiayanyide.com"
 LANGS = ["", "en/", "zh-hant/", "ja/", "ko/"]
 EXPECT_TITLE = {
     "": "四柱八字基础教材",
-    "en/": "Four Pillars BaZi Foundation Course",
+    "en/": "BaZi Foundation Course",
     "zh-hant/": "四柱八字基礎教材",
     "ja/": "四柱八字基礎教材",
     "ko/": "사주팔자 기초 교재",
