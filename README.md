@@ -8,7 +8,7 @@
 
 ## English
 
-**Four Pillars of Destiny: Foundational Textbook** — open, citable edition, version 1.1.0.
+**BaZi: Foundational Textbook** — open, citable edition, version 1.1.0.
 
 A 17-lesson introductory textbook on the Four Pillars (Bazi) system, written in Chinese and published as a structured open repository: the complete lesson text, 63 practice questions without answers, four machine-readable CSV appendices, and the build scripts.
 
