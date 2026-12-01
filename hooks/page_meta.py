@@ -93,6 +93,7 @@ EXTRA = {
     "contact/": "教材交流、内容勘误与课程咨询的联系渠道：邮箱与微信；另说明受理范围，不设购买与报名入口，不受理个案批命与排盘。",
     "method/": YITI_DUOMIAN + "附定维度、看力量、观组合三步次序与原文出处。",
     "notes/": "教材十七课中的邝楚嘉按语，按课次汇总，附导读与原文位置；点条目回到正文。",
+    "videos/": "教材要点的短视频讲解，中文口播与英文口播各一版；当前收「强弱是起点，不是结论」两条，回正文第 14、15 课。",
 }
 
 TITLES = {
@@ -318,6 +319,7 @@ def on_post_build(config):
     L.append("")
     L.append("- [一体多面](%smethod/): %s三步次序为定维度、看力量、观组合。" % (base, YITI_DUOMIAN))
     L.append("- [邝楚嘉按语索引](%snotes/): 十七课里作者的按语，按课次汇总，逐条回原文。" % base)
+    L.append("- [配套视频](%svideos/): 教材要点的短视频讲解，中文口播与英文口播各一版。" % base)
     L.append("")
     L.append("## 作者、版本与许可")
     L.append("")
@@ -414,6 +416,7 @@ def on_post_build(config):
         ("courses/", "about", "课程与教学服务"),
         ("method/", "method", "一体多面方法论"),
         ("notes/", "method", "邝楚嘉按语索引"),
+        ("videos/", "videos", "配套视频"),
         ("contact/", "about", "联系与勘误"),
     ):
         pages.append({
