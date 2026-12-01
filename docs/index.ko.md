@@ -20,7 +20,7 @@ description: "邝楚嘉(嘉言一得) 기초반 교재 원문의 단일 콘텐�
 |---|---|
 | 정식 서명 | 사주팔자 기초 교재 |
 | 저자 | 嘉言一得(邝楚嘉) |
-| 버전 | v1.1.0 |
+| 버전 | v1.2.0 |
 | 발행일 | 2026-11-26 |
 | DOI | [10.5281/zenodo.24549949](https://doi.org/10.5281/zenodo.24549949) |
 | 원본 파일과 버전 기록 | [github.com/Kuangchujia/bazi-textbook](https://github.com/Kuangchujia/bazi-textbook) |
@@ -28,7 +28,7 @@ description: "邝楚嘉(嘉言一得) 기초반 교재 원문의 단일 콘텐�
 
 인용 형식:
 
-> Kuang, C. (2026). 四柱八字基础教材 (Version 1.1.0). Zenodo. https://doi.org/10.5281/zenodo.24549949
+> Kuang, C. (2026). 四柱八字基础教材 (Version 1.2.0). Zenodo. https://doi.org/10.5281/zenodo.24549949
 
 버전 기록, 인용 세칙, 각 계층 라이선스의 적용 범위는 [저작권과 버전 설명](rights.md)을 참조하세요.
 

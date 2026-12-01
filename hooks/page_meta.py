@@ -17,7 +17,7 @@ import os
 import re
 import subprocess
 
-VERSION = "1.1.0"
+VERSION = "1.2.0"
 PUBLISHED = "2026-11-26"          # v1.0.0 发布日；页面最后修订日另按 git 记录取值
 DOI = "https://doi.org/10.5281/zenodo.24549949"
 
@@ -286,7 +286,7 @@ def on_post_build(config):
     L = []
     L.append("# 四柱八字基础教材")
     L.append("")
-    L.append("> 邝楚嘉（嘉言一得）著，基础班四篇十七课、12+万字，2026 年 11 月发布，现行 v1.1.0，"
+    L.append("> 邝楚嘉（嘉言一得）著，基础班四篇十七课、12+万字，2026 年 11 月发布，现行 v1.2.0，"
              "DOI 10.5281/zenodo.24549949。教材原文、无答案练习与结构化附录在此免费公开阅读。")
     L.append("")
     L.append("本站是《四柱八字基础教材》的单一内容源。正文为作者自撰，逐课原文未删改。"

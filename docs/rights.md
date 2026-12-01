@@ -1,5 +1,5 @@
 ---
-description: 《四柱八字基础教材》v1.1.0 的版本记录、DOI 与分层授权：教材与练习 CC BY-NC-SA 4.0，附录数据 CC BY 4.0，自编脚本 MIT。
+description: 《四柱八字基础教材》v1.2.0 的版本记录、DOI 与分层授权：教材与练习 CC BY-NC-SA 4.0，附录数据 CC BY 4.0，自编脚本 MIT。
 ---
 
 # 版权与版本说明
@@ -10,7 +10,7 @@ description: 《四柱八字基础教材》v1.1.0 的版本记录、DOI 与分�
 |---|---|
 | 正式书名 | 四柱八字基础教材 |
 | 作者 | 嘉言一得（邝楚嘉） |
-| 版本 | v1.1.0 |
+| 版本 | v1.2.0 |
 | 发布日期 | 2026-11-26 |
 | DOI | [10.5281/zenodo.24549949](https://doi.org/10.5281/zenodo.24549949) |
 | 归档记录 | [zenodo.org/records/24549949](https://zenodo.org/records/24549949) |
@@ -46,7 +46,7 @@ v1.0.0 归档时的逐件 SHA256 基线存于仓库 `SHA256SUMS-v1.0.0.txt`；`S
 
 ## 引用
 
-> Kuang, C. (2026). 四柱八字基础教材 (Version 1.1.0). Zenodo. https://doi.org/10.5281/zenodo.24549948
+> Kuang, C. (2026). 四柱八字基础教材 (Version 1.2.0). Zenodo. https://doi.org/10.5281/zenodo.24549948
 
 引用整体用上列 DOI；引用单课可注明课次与本页地址，例如：
 

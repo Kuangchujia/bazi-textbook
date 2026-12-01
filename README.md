@@ -8,13 +8,13 @@
 
 ## English
 
-**BaZi: Foundational Textbook** — open, citable edition, version 1.1.0.
+**BaZi: Foundational Textbook** — open, citable edition, version 1.2.0.
 
 A 17-lesson introductory textbook on the Four Pillars (Bazi) system, written in Chinese and published as a structured open repository: the complete lesson text, 63 practice questions without answers, four machine-readable CSV appendices, and the build scripts.
 
 - Read online: https://bazi-textbook.jiayanyide.com/
 - Archived version: https://doi.org/10.5281/zenodo.24549949
-- Cite as: Kuang, C. (2026). 四柱八字基础教材 (Version 1.1.0). Zenodo. https://doi.org/10.5281/zenodo.24549949
+- Cite as: Kuang, C. (2026). 四柱八字基础教材 (Version 1.2.0). Zenodo. https://doi.org/10.5281/zenodo.24549949
 
 **Scope.** The course runs from the sexagenary cycle, yin-yang and the five phases, the ten heavenly stems and twelve earthly branches, through the ten gods (shishen), patterns (geju), strength assessment, spirits and shensha, to luck cycles. It is a teaching text within the traditional Chinese metaphysics tradition: its judgments are internal to that system and are not presented as scientifically established.
 

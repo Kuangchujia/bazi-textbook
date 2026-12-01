@@ -20,7 +20,7 @@ The whole book starts with yin and yang, the five phases and the stems and branc
 |---|---|
 | Formal title | BaZi Foundation Textbook |
 | Author | Jiayanyide (Kuang Chujia) |
-| Version | v1.1.0 |
+| Version | v1.2.0 |
 | Release date | 2026-11-26 |
 | DOI | [10.5281/zenodo.24549949](https://doi.org/10.5281/zenodo.24549949) |
 | Source files and version record | [github.com/Kuangchujia/bazi-textbook](https://github.com/Kuangchujia/bazi-textbook) |
@@ -28,7 +28,7 @@ The whole book starts with yin and yang, the five phases and the stems and branc
 
 Citation format:
 
-> Kuang, C. (2026). BaZi Foundation Textbook (Version 1.1.0). Zenodo. https://doi.org/10.5281/zenodo.24549949
+> Kuang, C. (2026). BaZi Foundation Textbook (Version 1.2.0). Zenodo. https://doi.org/10.5281/zenodo.24549949
 
 For the version record, citation details and the scope of each tier of licence, see [Rights and version notes](rights.md).
 
