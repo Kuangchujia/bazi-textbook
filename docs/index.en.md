@@ -9,10 +9,11 @@ Kuang Chujia (Jiayanyide), foundation course: four parts, seventeen lessons, 120
 
 The whole book starts with yin and yang, the five phases and the stems and branches, then goes on to the five combinations of the heavenly stems, the relations among the earthly branches, the setting out of the eight characters, the twelve stages of growth and decline, the assigning of the ten gods, the images of the ten gods, combinations of the ten gods, strength and decline with restraint and support, spirits and stars, and ten-year luck and yearly luck. Each lesson stands on its own and connects with the ones before and after; you can read from the beginning or take a single lesson as needed.
 
-## Two special entries
+## Three special entries
 
 - [One body, many faces: methodology](method.md) — the core chart-reading sequence of the textbook: fix the dimension, weigh the force, observe the combination.
 - [Index of Kuang Chujia's notes](notes.md) — the author's notes across the seventeen lessons, gathered lesson by lesson, each leading back to the original text.
+- [Videos](videos.md) — short videos covering key points of the textbook, with a Mandarin and an English voiceover edition.
 
 ## Version and citation
 
