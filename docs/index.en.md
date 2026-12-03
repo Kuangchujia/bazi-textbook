@@ -47,13 +47,17 @@ For the version record, citation details and the scope of each tier of licence, 
 
 ## Related sites
 
-This site is the reading and citation entry for the *BaZi Foundation Textbook*. There are three other sites, each with its own direction:
+This site is the reading and citation entry for the *BaZi Foundation Textbook*. The three other sites have distinct scopes, and findings in one do not vouch for another:
 
-- [Shushu site jiayanyide.com](https://jiayanyide.com/): the main site on the traditional arts by the same author. The seventeen lessons here are a laid-out reading edition; on the main site there is the complete original text of each lesson, worked examples and folded answers, as well as a [glossary of terms](https://jiayanyide.com/bazi/glossary/terms/) (entries on the four pillars, the ten gods, hidden stems, the useful god, chart patterns, and so on) and research by topic. For the original questions and further reading, go to the main site; to read the lessons in sequence, stay here.
-- [Chinese calendar and historical astronomy kuangchujia.com](https://kuangchujia.com/): the changeover of solar terms and the new year, the calculation of stem-branch day counts, and the textual research and data on the degrees of the twenty-eight mansions. Calendar research and this textbook are two separate systems; findings in one do not vouch for the other.
+- [Shushu site jiayanyide.com](https://jiayanyide.com/): the main site on the traditional arts by the same author, where the complete original text of each lesson, worked examples and folded answers can be checked. The textbook's [classical sources and theoretical framework](https://jiayanyide.com/bazi/classics/), [foundation course](https://jiayanyide.com/bazi/basic/) and [One Body, Many Faces methodology](https://jiayanyide.com/method/) are set out there, and the [glossary of terms](https://jiayanyide.com/bazi/glossary/terms/) covers the four pillars, the ten gods, hidden stems, the useful god and chart patterns. The seventeen lessons here are a laid-out reading edition; for the original questions and further reading, go to the main site.
+- [Chinese calendar and historical astronomy kuangchujia.com](https://kuangchujia.com/): stem-branch day counts and the changeover of solar terms and the new year can be checked against the [calendar system](https://kuangchujia.com/calendar/) and [calendar datasets](https://kuangchujia.com/dataset/), which also carry the textual research and data on the degrees of the twenty-eight mansions. Calendar research and this textbook are two separate systems; findings in one do not vouch for the other.
 - [Chaoshan custom wiki chaoshanwiki.com](https://chaoshanwiki.com/): a digital knowledge base of Chaoshan folk customs, with no overlap of content with this site.
 
 The machine-readable site guide is at [llms.txt](https://bazi-textbook.jiayanyide.com/llms.txt), and the full page list is at [sitemap.xml](https://bazi-textbook.jiayanyide.com/sitemap.xml).
+
+## The textbook and adjacent fields
+
+The stem-branch time reckoning used in the textbook has a calendrical relationship with solar-term astronomy that can be checked against the [calendar system](https://kuangchujia.com/calendar/) and [calendar datasets](https://kuangchujia.com/dataset/). Calendar data, divinatory theory and specific interpretations belong to two distinct systems: their sources may be cross-checked, but findings in one do not vouch for the other.
 
 ## Reading boundaries
 

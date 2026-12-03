@@ -46,13 +46,17 @@ description: "邝楚嘉（嘉言一得）の基礎班教材『四柱八字基礎
 
 ## 関連サイト
 
-当サイトは『四柱八字基礎教材』の閲覧と引用の入口です。ほかに三つのサイトがあり、それぞれ方向が異なります。
+当サイトは『四柱八字基礎教材』の閲覧と引用の入口です。ほかの三つのサイトは役割が異なり、一方の結論が他方の裏付けとなるものではありません。
 
-- [術数網 jiayanyide.com](https://jiayanyide.com/)：同じ作者の術数メインサイト。十七課は当サイトでは組版された閲覧本であり、メインサイトには各課の完全な原文、例題と折りたたみ解答があります。また[用語辞典](https://jiayanyide.com/bazi/glossary/terms/)（四柱、十神、藏干、用神、格局などの項目）と専門研究もあります。原題や延伸読物と照合するならメインサイトへ、課ごとに続けて読むなら当サイトへ。
-- [中国暦法と歴史天文 kuangchujia.com](https://kuangchujia.com/)：節気と歳首の交替、干支紀日の推算、二十八宿の宿度の考証とデータ。暦法考証と本教材は二つの体系に属し、一方の結論が他方の裏付けとなるものではありません。
+- [術数網 jiayanyide.com](https://jiayanyide.com/)：同じ作者の術数メインサイト。各課の完全な原文、例題と折りたたみ解答を照合できます。教材の[古典と理論框架](https://jiayanyide.com/bazi/classics/)、[基礎課程](https://jiayanyide.com/bazi/basic/)、[一体多面の方法論](https://jiayanyide.com/method/)は同サイトで展開され、[用語辞典](https://jiayanyide.com/bazi/glossary/terms/)では四柱、十神、藏干、用神、格局などを引けます。十七課は当サイトでは組版された閲覧本です。原題や延伸読物と照合するならメインサイトへ。
+- [中国暦法と歴史天文 kuangchujia.com](https://kuangchujia.com/)：干支紀日の推算と節気・歳首の交替は、[暦法体系](https://kuangchujia.com/calendar/)と[暦法データ](https://kuangchujia.com/dataset/)で照合できます。二十八宿の宿度の考証とデータも同サイトにあります。暦法考証と本教材は二つの体系に属し、一方の結論が他方の裏付けとなるものではありません。
 - [潮俗網 chaoshanwiki.com](https://chaoshanwiki.com/)：潮汕民俗のデジタル知識庫で、当サイトとは内容が重なりません。
 
 機械可読なサイト案内は [llms.txt](https://bazi-textbook.jiayanyide.com/llms.txt)、全サイトのページ一覧は [sitemap.xml](https://bazi-textbook.jiayanyide.com/sitemap.xml) を参照してください。
+
+## 教材と隣接する分野
+
+教材で用いる干支紀時と節気暦法には照合可能な暦法上の関係があり、推算の根拠は暦法站の[暦法体系](https://kuangchujia.com/calendar/)と[暦法データ](https://kuangchujia.com/dataset/)にあります。暦法データと術数理論・具体的な推断は二つの体系に属し、出典の相互照合はできても、一方の結論が他方の裏付けとなるものではありません。
 
 ## 閲覧の境界
 

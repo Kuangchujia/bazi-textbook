@@ -46,13 +46,17 @@ description: "鄺楚嘉（嘉言一得）基礎班四篇十七課、12+萬字。
 
 ## 相關站點
 
-本站是《四柱八字基礎教材》的閱讀與引用入口，另有三個站點，方向各自分開：
+本站是《四柱八字基礎教材》的閱讀與引用入口，三站分工如下，各自的結論互不背書：
 
-- [術數網 jiayanyide.com](https://jiayanyide.com/)：同一作者的術數主站。十七課在本站是排過版的閱讀本，主站有每課的完整原文、例題與摺疊答案，另有[術語詞典](https://jiayanyide.com/bazi/glossary/terms/)（四柱、十神、藏干、用神、格局等詞條）與專題研究。要對照原題與擴展閱讀，去主站；要按課連續讀，在本站。
-- [中國曆法與歷史天文 kuangchujia.com](https://kuangchujia.com/)：節氣與歲首的更替、干支紀日的推算、二十八宿宿度的考據與數據。曆法考據與本教材屬兩套體系，一處的結論不為另一處作背書。
+- [術數網 jiayanyide.com](https://jiayanyide.com/)：同一作者的術數主站，可對照各課完整原文、例題與摺疊答案；教材的[典籍與理論框架](https://jiayanyide.com/bazi/classics/)、[基礎課程](https://jiayanyide.com/bazi/basic/)與[一體多面方法論](https://jiayanyide.com/method/)在此展開，[術語詞典](https://jiayanyide.com/bazi/glossary/terms/)可查四柱、十神、藏干、用神、格局等詞條。十七課在本站是排過版的連續閱讀本；要對照原題與擴展閱讀，去主站。
+- [中國曆法與歷史天文 kuangchujia.com](https://kuangchujia.com/)：干支紀日的推算與節氣歲首的更替，可從[曆法體系](https://kuangchujia.com/calendar/)與[曆法數據](https://kuangchujia.com/dataset/)核對；二十八宿宿度的考據與數據亦在此。曆法考據與本教材屬兩套體系，一處的結論不為另一處作背書。
 - [潮俗網 chaoshanwiki.com](https://chaoshanwiki.com/)：潮汕民俗數字知識庫，與本站無內容交疊。
 
 機器可讀的站點導讀見 [llms.txt](https://bazi-textbook.jiayanyide.com/llms.txt)，全站頁面清單見 [sitemap.xml](https://bazi-textbook.jiayanyide.com/sitemap.xml)。
+
+## 教材與相鄰學科
+
+教材所用干支紀時與節氣曆法之間存在可核對的曆法關係，相關推算依據見曆法站的[曆法體系](https://kuangchujia.com/calendar/)與[曆法數據](https://kuangchujia.com/dataset/)。曆法數據與術數理論及具體推斷分屬兩套體系，可相互核對出處，不以一處的結論為另一處作背書。
 
 ## 閱讀邊界
 

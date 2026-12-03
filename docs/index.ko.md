@@ -46,13 +46,17 @@ description: "邝楚嘉(嘉言一得) 기초반 교재 원문의 단일 콘텐�
 
 ## 관련 사이트
 
-이 사이트는 『사주팔자 기초 교재』의 열람과 인용 입구이며, 방향이 각각 다른 세 사이트가 더 있습니다.
+이 사이트는 『사주팔자 기초 교재』의 열람과 인용 입구이며, 다른 세 사이트는 역할이 각각 다릅니다. 한쪽의 결론이 다른 쪽을 보증하지 않습니다.
 
-- [술수망 jiayanyide.com](https://jiayanyide.com/): 같은 저자의 술수 주요 사이트입니다. 열일곱 과는 이 사이트에서 조판된 열람본이고, 주요 사이트에는 각 과의 완전한 원문, 예제와 접힌 정답이 있습니다. 또한 [용어 사전](https://jiayanyide.com/bazi/glossary/terms/)(사주, 십신, 장간, 용신, 격국 등의 항목)과 주제 연구가 있습니다. 원제와 확장 읽기를 대조하려면 주요 사이트로, 과별로 이어서 읽으려면 이 사이트로 오세요.
-- [중국 역법과 역사 천문 kuangchujia.com](https://kuangchujia.com/): 절기와 세수(歲首)의 교체, 간지기일의 추산, 이십팔수 숙도(宿度)의 고증과 데이터. 역법 고증과 본 교재는 두 체계에 속하며, 한쪽의 결론이 다른 쪽을 보증하지 않습니다.
+- [술수망 jiayanyide.com](https://jiayanyide.com/): 같은 저자의 술수 주요 사이트로, 각 과의 완전한 원문, 예제와 접힌 정답을 대조할 수 있습니다. 교재의 [고전과 이론 체계](https://jiayanyide.com/bazi/classics/), [기초 과정](https://jiayanyide.com/bazi/basic/), [일체다면 방법론](https://jiayanyide.com/method/)이 이곳에서 전개되며, [용어 사전](https://jiayanyide.com/bazi/glossary/terms/)에서 사주, 십신, 장간, 용신, 격국 등을 찾을 수 있습니다. 열일곱 과는 이 사이트에서 조판된 열람본입니다. 원제와 확장 읽기를 대조하려면 주요 사이트로 가세요.
+- [중국 역법과 역사 천문 kuangchujia.com](https://kuangchujia.com/): 간지기일의 추산과 절기·세수의 교체는 [역법 체계](https://kuangchujia.com/calendar/)와 [역법 데이터](https://kuangchujia.com/dataset/)에서 대조할 수 있으며, 이십팔수 숙도의 고증과 데이터도 이곳에 있습니다. 역법 고증과 본 교재는 두 체계에 속하며, 한쪽의 결론이 다른 쪽을 보증하지 않습니다.
 - [조속망 chaoshanwiki.com](https://chaoshanwiki.com/): 조산(潮汕) 민속 디지털 지식 기반으로, 이 사이트와 내용이 겹치지 않습니다.
 
 기계가 읽을 수 있는 사이트 안내는 [llms.txt](https://bazi-textbook.jiayanyide.com/llms.txt), 전체 페이지 목록은 [sitemap.xml](https://bazi-textbook.jiayanyide.com/sitemap.xml)에 있습니다.
+
+## 교재와 인접 분야
+
+교재에서 쓰는 간지기시와 절기 역법 사이에는 대조 가능한 역법적 관계가 있으며, 추산의 근거는 역법站의 [역법 체계](https://kuangchujia.com/calendar/)와 [역법 데이터](https://kuangchujia.com/dataset/)에 있습니다. 역법 데이터와 술수 이론 및 구체적 추단은 두 체계에 속하므로, 출처를 상호 대조할 수는 있어도 한쪽의 결론이 다른 쪽을 보증하지 않습니다.
 
 ## 열람의 경계
 
