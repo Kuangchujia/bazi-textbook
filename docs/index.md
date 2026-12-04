@@ -43,6 +43,7 @@ description: 邝楚嘉（嘉言一得）《四柱八字基础教材》四篇十�
 - [关于嘉言一得](author.md)
 - [版权与版本说明](rights.md)
 - [课程与教学服务](courses.md)
+- [研修班试读入口（主站）](https://jiayanyide.com/bazi/geju-lectures/)
 
 ## 相关站点
 
