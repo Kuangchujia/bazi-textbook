@@ -11,7 +11,7 @@ description: "嘉言一得（鄺楚嘉）的作者簡介、研究方向、研習
 
 除傳統術數研究與教學外，作者還開展中國傳統曆法與歷史天文研究，以及潮汕民俗與地方文化數據整理，相關成果分別通過專業網站、開放數據倉庫及學術歸檔發布。
 
-公開檔案：[GitHub 個人主頁](https://github.com/Kuangchujia) · [ORCID 0009-0002-7650-833X](https://orcid.org/0009-0002-7650-833X) · [OpenAlex A5151908354](https://openalex.org/authors/A5151908354) · [個人主站](https://jiayanyide.com/about/)
+公開檔案：[GitHub 個人主頁](https://github.com/Kuangchujia) · [ORCID 0009-0002-7650-833X](https://orcid.org/0009-0002-7650-833X) · [OpenAlex A5151908354](https://openalex.org/authors/A5151908354) · [Wikidata 身分識別碼 Q141874093](https://www.wikidata.org/wiki/Q141874093) · [個人主站](https://jiayanyide.com/about/)
 
 ## 研究方向
 

@@ -11,7 +11,7 @@ Kuang Chujia, pen name Jiayanyide, from Jieyang, Guangdong, is an independent re
 
 Alongside research and teaching in the traditional arts, the author also conducts research on the traditional Chinese calendar and historical astronomy, and organises data on Chaoshan folk customs and local culture; the relevant results are published through specialist websites, open data repositories and scholarly archives respectively.
 
-Public profiles: [GitHub profile](https://github.com/Kuangchujia) · [ORCID 0009-0002-7650-833X](https://orcid.org/0009-0002-7650-833X) · [OpenAlex A5151908354](https://openalex.org/authors/A5151908354) · [personal main site](https://jiayanyide.com/about/)
+Public profiles: [GitHub profile](https://github.com/Kuangchujia) · [ORCID 0009-0002-7650-833X](https://orcid.org/0009-0002-7650-833X) · [OpenAlex A5151908354](https://openalex.org/authors/A5151908354) · [Wikidata identifier Q141874093](https://www.wikidata.org/wiki/Q141874093) · [personal main site](https://jiayanyide.com/about/)
 
 ## Research directions
 

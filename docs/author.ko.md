@@ -11,7 +11,7 @@ description: "嘉言一得(邝楚嘉)의 저자 소개, 연구 방향, 수학 �
 
 전통 술수 연구와 교육 외에도 중국 전통 역법과 역사 천문 연구, 그리고 조산 민속과 지방 문화 데이터 정리를 수행하며, 관련 성과를 전문 웹사이트, 공개 데이터 저장소 및 학술 아카이브를 통해 발표합니다.
 
-공개 기록: [GitHub 개인 페이지](https://github.com/Kuangchujia) · [ORCID 0009-0002-7650-833X](https://orcid.org/0009-0002-7650-833X) · [OpenAlex A5151908354](https://openalex.org/authors/A5151908354) · [개인 주요 사이트](https://jiayanyide.com/about/)
+공개 기록: [GitHub 개인 페이지](https://github.com/Kuangchujia) · [ORCID 0009-0002-7650-833X](https://orcid.org/0009-0002-7650-833X) · [OpenAlex A5151908354](https://openalex.org/authors/A5151908354) · [Wikidata 식별자 Q141874093](https://www.wikidata.org/wiki/Q141874093) · [개인 주요 사이트](https://jiayanyide.com/about/)
 
 ## 연구 방향
 

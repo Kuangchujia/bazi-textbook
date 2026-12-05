@@ -11,7 +11,7 @@ description: 嘉言一得（邝楚嘉）的作者简介、研究方向、研习�
 
 除传统术数研究与教学外，作者还开展中国传统历法与历史天文研究，以及潮汕民俗与地方文化数据整理，相关成果分别通过专业网站、开放数据仓库及学术归档发布。
 
-公开档案：[GitHub 个人主页](https://github.com/Kuangchujia) · [ORCID 0009-0002-7650-833X](https://orcid.org/0009-0002-7650-833X) · [OpenAlex A5151908354](https://openalex.org/authors/A5151908354) · [个人主站](https://jiayanyide.com/about/)
+公开档案：[GitHub 个人主页](https://github.com/Kuangchujia) · [ORCID 0009-0002-7650-833X](https://orcid.org/0009-0002-7650-833X) · [OpenAlex A5151908354](https://openalex.org/authors/A5151908354) · [Wikidata 身份标识 Q141874093](https://www.wikidata.org/wiki/Q141874093) · [个人主站](https://jiayanyide.com/about/)
 
 ## 研究方向
 
