@@ -15,8 +15,19 @@ Allow: /
 User-agent: PerplexityBot
 Allow: /
 
-# 说明：GPTBot、ClaudeBot、CCBot、Google-Extended 属训练用途，仍按上方的
-# User-agent: * 处理（允许抓取）；其使用范围受 CC BY-NC-SA 4.0 约束，
-# 不得用于商业用途，转载与再分发须署名并保留来源链接。
+# 训练类爬虫：禁止抓取（2026-12-10 作者裁定，与主站 jiayanyide.com 策略统一）。
+# 检索/引用类爬虫（OAI-SearchBot、Claude-SearchBot、PerplexityBot）仍按上方 Allow 放行，
+# 教材正文可被引擎检索并标注出处，但不进入模型训练。授权见 /rights/。
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
 
 Sitemap: https://bazi-textbook.jiayanyide.com/sitemap.xml
