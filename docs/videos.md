@@ -20,4 +20,21 @@
 - 中文口播：<https://youtube.com/shorts/0Yvh9j1MsAM>
 - 英文口播：<https://youtube.com/shorts/e44coH47RHQ>
 
+## 同一个八字，为什么结论会不同
+
+[第 1 课](textbook/L01.md)讲结构原理。命局结构相同，关注的关系不同，结论便不是唯一，而是一组条件——这便是「一体多面」。下面这条讲清单一维度判断的边界，以及交叉核对的方法。
+
+<p><iframe width="400" height="711" src="https://www.youtube-nocookie.com/embed/KpxKR_3hIOQ" title="同一个八字，为什么结论会不同？｜嘉言一得（中文口播）" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></p>
+
+- 中文口播：<https://youtube.com/shorts/KpxKR_3hIOQ>
+- 英文口播（同一主题的英文版）：<https://youtube.com/shorts/D7KncHDdpf4>
+
+## 有正官就一定富贵吗
+
+[第 1 课](textbook/L01.md)以正官为纲领。原文说得很清楚：正官居于社会属性的核心，但并非有正官即等于富贵——关键在它得不得力：得财星来生、得印星来护，官星才立得住。下面这条只讲这一条结构原理。
+
+<p><iframe width="400" height="711" src="https://www.youtube-nocookie.com/embed/dOEef2jkDjI" title="有正官就一定富贵吗？关键看它得不得力｜S04（中文口播）" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></p>
+
+- 中文口播：<https://youtube.com/shorts/dOEef2jkDjI>
+
 更多短视频发布在 YouTube 频道 [@chujiakuang](https://www.youtube.com/@chujiakuang)；带例题与折叠答案的完整原文与扩展阅读，见[术数网视频专栏](https://jiayanyide.com/videos/)。
