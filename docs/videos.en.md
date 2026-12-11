@@ -42,4 +42,12 @@ Short videos covering key points of the textbook, about a minute each, with a Ma
 
 - Mandarin voiceover: <https://youtube.com/shorts/dOEef2jkDjI>
 
+## Does a transparent stem necessarily have strength?
+
+[Lesson 10](textbook/L10.md) distinguishes appearing in the stems from taking root in the branches: a stem reappearing from a hidden branch is "transparent", while a stem with a root of the same element in a branch is "rooted" — rooted means substantial, unrooted means hollow. Appearing without a root is called "floating", with form but no substance. This short covers that single structural point.
+
+<p><iframe width="400" height="711" src="https://www.youtube-nocookie.com/embed/rtADHlREV8Q" title="Does a transparent stem necessarily have strength? | S05 (Mandarin voiceover)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></p>
+
+- Mandarin voiceover: <https://youtube.com/shorts/rtADHlREV8Q>
+
 More shorts are posted on the YouTube channel [@chujiakuang](https://www.youtube.com/@chujiakuang). For the full text with worked examples and fold-out answers, see the video column on the main site: [jiayanyide.com/videos](https://jiayanyide.com/videos/).

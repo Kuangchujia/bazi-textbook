@@ -37,4 +37,12 @@
 
 - 中文口播：<https://youtube.com/shorts/dOEef2jkDjI>
 
+## 天干透出就一定有力吗
+
+[第 10 课](textbook/L10.md)讲透干与通根：透干是地支藏干在天干再现，通根是天干在地支有相同五行之根——有根则实，无根则虚。只有透出而不通根，称为虚浮，有名无实。下面这条只讲这一条结构原理。
+
+<p><iframe width="400" height="711" src="https://www.youtube-nocookie.com/embed/rtADHlREV8Q" title="天干透出就一定有力吗？关键看通根｜S05（中文口播）" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></p>
+
+- 中文口播：<https://youtube.com/shorts/rtADHlREV8Q>
+
 更多短视频发布在 YouTube 频道 [@chujiakuang](https://www.youtube.com/@chujiakuang)；带例题与折叠答案的完整原文与扩展阅读，见[术数网视频专栏](https://jiayanyide.com/videos/)。
