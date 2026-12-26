@@ -46,6 +46,7 @@ not_in_nav: |
 
 nav:
   - 首页: index.md
+  - 体系总纲: overview.md
   - 教材正文:
       - 第1课 · 概论: textbook/L01.md
       - 第2课 · 阴阳五行: textbook/L02.md
@@ -92,6 +93,7 @@ plugins:
           site_name: 四柱八字基礎教材
           nav_translations:
             首页: 首頁
+            体系总纲: 體系總綱
             教材正文: 教材正文
             练习: 練習
             附录数据: 附錄數據
@@ -104,6 +106,7 @@ plugins:
           site_name: BaZi Foundation Course
           nav_translations:
             首页: Home
+            体系总纲: System in brief
             教材正文: Course
             练习: Exercises
             附录数据: Appendix data
@@ -116,6 +119,7 @@ plugins:
           site_name: 四柱八字基礎教材
           nav_translations:
             首页: ホーム
+            体系总纲: 体系総綱
             教材正文: 教材本文
             练习: 練習
             附录数据: 付録データ
@@ -128,6 +132,7 @@ plugins:
           site_name: 사주팔자 기초 교재
           nav_translations:
             首页: 홈
+            体系总纲: 체계 총강
             教材正文: 교재 본문
             练习: 연습
             附录数据: 부록 데이터
