@@ -1,6 +1,6 @@
 ---
 lang: en
-description: "The author profile of Jiayanyide (Kuang Chujia): research directions, a chronology of study, scholarly and teaching approach, and an overview of the textbook. He has studied the traditional arts since 1996 and has taught since 2013."
+description: "The author profile of Jiayanyide (Kuang Chujia): research directions, a chronology of study, an approach to study and teaching, and an overview of the textbook. He has studied the traditional arts since 1996 and has taught since 2013."
 ---
 
 # About Jiayanyide
@@ -9,7 +9,7 @@ description: "The author profile of Jiayanyide (Kuang Chujia): research directio
 
 Kuang Chujia, pen name Jiayanyide, from Jieyang, Guangdong, is an independent researcher and teacher of the traditional arts. Since 1996 he has studied the traditional arts, working over the long term on the study, theoretical research and organisation of a teaching system for the eight characters of the four pillars and Qi Men Dun Jia. Since 2013 he has given courses.
 
-Alongside research and teaching in the traditional arts, the author also conducts research on the traditional Chinese calendar and historical astronomy, and organises data on Chaoshan folk customs and local culture; the relevant results are published through specialist websites, open data repositories and scholarly archives respectively.
+Alongside research and teaching in the traditional arts, the author also conducts research on the traditional Chinese calendar and historical astronomy, and organises data on Chaoshan folk customs and local culture; the relevant results are published through specialist websites, open data repositories and public archives respectively.
 
 Public profiles: [GitHub profile](https://github.com/Kuangchujia) · [ORCID 0009-0002-7650-833X](https://orcid.org/0009-0002-7650-833X) · [OpenAlex A5151908354](https://openalex.org/authors/A5151908354) · [Wikidata identifier Q141874093](https://www.wikidata.org/wiki/Q141874093) · [personal main site](https://jiayanyide.com/about/)
 
@@ -34,7 +34,7 @@ Public profiles: [GitHub profile](https://github.com/Kuangchujia) · [ORCID 0009
 
 Over ten thousand cases accumulated, a personal count; there are also records of casting charts on the spot at conferences on the *Yi*. The original account is at [jiayanyide.com/about](https://jiayanyide.com/about/).
 
-## Scholarly and teaching approach
+## Approach to study and teaching
 
 Learning the eight characters can be divided into phases: reading the classics in the early years, years of looking at case charts in forums in the middle, later studying under a teacher, and after that writing teaching notes and giving courses. These phases do not replace one another; the foundation laid in the earlier one remains in use later.
 

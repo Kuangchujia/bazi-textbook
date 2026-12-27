@@ -103,7 +103,7 @@ plugins:
             课程与教学服务: 課程與教學服務
         - locale: en
           name: English
-          site_name: BaZi Foundation Course
+          site_name: BaZi Foundation Textbook
           nav_translations:
             首页: Home
             体系总纲: System in brief

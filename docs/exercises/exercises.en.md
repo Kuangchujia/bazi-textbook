@@ -11,7 +11,7 @@ description: "All 63 practice questions from the seventeen lessons of the BaZi F
 This booklet copies the question texts of the "practice" sections on the seventeen public lesson pages of the *BaZi Foundation Textbook*, lesson by lesson, without changing the words or composing new questions.
 The folded answers originally in the textbook are not included at all; where the original question has no answer, this booklet supplies none.
 To check the source, follow the original address under each lesson heading.
-This site provides material for academic discussion only, not specific fortune-telling.
+This site provides material for teaching discussion and study only, not specific fortune-telling.
 
 ---
 

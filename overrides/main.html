@@ -1,5 +1,33 @@
 {% extends "base.html" %}
 
+{% block htmltitle %}
+{% if page %}
+{% set _src = page.file.src_uri if page.file and page.file.src_uri else '' %}
+{% set _lang = page.meta.lang if page.meta and page.meta.lang else '' %}
+{% set loc = _lang if _lang else ('zh-hant' if _src.endswith('.zh-hant.md') else 'en' if _src.endswith('.en.md') else 'ja' if _src.endswith('.ja.md') else 'ko' if _src.endswith('.ko.md') else 'zh') %}
+{% set rel = page.url %}
+{% if rel.startswith('zh-hant/') %}{% set rel = rel[8:] %}{% elif rel.startswith('en/') %}{% set rel = rel[3:] %}{% elif rel.startswith('ja/') %}{% set rel = rel[3:] %}{% elif rel.startswith('ko/') %}{% set rel = rel[3:] %}{% endif %}
+{% set AUTH = {"zh": "邝楚嘉（嘉言一得）", "zh-hant": "鄺楚嘉（嘉言一得）", "en": "Kuang Chujia (Jiayanyide)", "ja": "邝楚嘉（嘉言一得）", "ko": "邝楚嘉(嘉言一得)"} %}
+{% set HOME_TITLE = {
+  "zh": "四柱八字基础教材｜邝楚嘉（嘉言一得）· 十七课原文与引用入口",
+  "zh-hant": "四柱八字基礎教材｜鄺楚嘉（嘉言一得）· 十七課原文與引用入口",
+  "en": "BaZi Foundation Textbook | Kuang Chujia (Jiayanyide) · Seventeen Lessons in Full and Citation Entry",
+  "ja": "四柱八字基礎教材｜邝楚嘉（嘉言一得）・十七課の原文と引用の入口",
+  "ko": "사주팔자 기초 교재｜邝楚嘉(嘉言一得) · 열일곱 과 원문과 인용 안내"
+} %}
+{% if rel in ('', '.') %}
+<title>{{ HOME_TITLE[loc] }}</title>
+{% elif rel.startswith('textbook/') %}
+{% set lt = page.meta.lesson_title if page.meta and page.meta.lesson_title is defined else page.title %}
+<title>{{ lt }}{{ ' | ' if loc in ('en', 'ko') else '｜' }}{{ AUTH[loc] }}{{ ' · ' if loc in ('en', 'ko') else '· ' }}{{ config.site_name }}</title>
+{% else %}
+{% set pt = page.title | striptags %}
+{% set has_author = ('邝楚嘉' in pt) or ('鄺楚嘉' in pt) or ('嘉言一得' in pt) or ('Kuang Chujia' in pt) or ('Jiayanyide' in pt) %}
+{% if has_author %}<title>{{ pt }}</title>{% else %}<title>{{ pt }}{{ ' | ' if loc in ('en', 'ko') else '｜' }}{{ AUTH[loc] }}</title>{% endif %}
+{% endif %}
+{% endif %}
+{% endblock %}
+
 {% block extrahead %}
   {{ super() }}
   <link rel="alternate" hreflang="x-default" href="{{ config.site_url }}">
@@ -11,17 +39,54 @@
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','{{ config.extra.ga4 }}');</script>
   {% endif %}
   {% if page %}
-  {% set locale = page.meta.lang if page.meta.lang else "zh" %}
-  {% set LD_LANG = {"zh":"zh-CN","zh-hant":"zh-Hant","en":"en","ja":"ja","ko":"ko"}[locale] %}
-  {% set OG_LOCALE = {"zh":"zh_CN","zh-hant":"zh_TW","en":"en_US","ja":"ja_JP","ko":"ko_KR"}[locale] %}
-  {% set page_url = config.site_url + ('' if page.url == '.' else page.url) %}
+  {% set _src = page.file.src_uri if page.file and page.file.src_uri else '' %}
+  {% set _lang = page.meta.lang if page.meta and page.meta.lang else '' %}
+  {% set loc = _lang if _lang else ('zh-hant' if _src.endswith('.zh-hant.md') else 'en' if _src.endswith('.en.md') else 'ja' if _src.endswith('.ja.md') else 'ko' if _src.endswith('.ko.md') else 'zh') %}
+  {% set rel = page.url %}
+  {% if rel.startswith('zh-hant/') %}{% set rel = rel[8:] %}{% elif rel.startswith('en/') %}{% set rel = rel[3:] %}{% elif rel.startswith('ja/') %}{% set rel = rel[3:] %}{% elif rel.startswith('ko/') %}{% set rel = rel[3:] %}{% endif %}
+  {% set is_home = rel in ('', '.') %}
+  {% set LD_LANG = {"zh":"zh-CN","zh-hant":"zh-Hant","en":"en","ja":"ja","ko":"ko"}[loc] %}
+  {% set OG_LOCALE = {"zh":"zh_CN","zh-hant":"zh_TW","en":"en_US","ja":"ja_JP","ko":"ko_KR"}[loc] %}
+  {% set LOC_PRE = {"zh":"","zh-hant":"zh-hant/","en":"en/","ja":"ja/","ko":"ko/"}[loc] %}
+  {% set HOME_LABEL = {"zh":"首页","zh-hant":"首頁","en":"Home","ja":"ホーム","ko":"홈"}[loc] %}
+  {% set AUTH = {"zh": "邝楚嘉（嘉言一得）", "zh-hant": "鄺楚嘉（嘉言一得）", "en": "Kuang Chujia (Jiayanyide)", "ja": "邝楚嘉（嘉言一得）", "ko": "邝楚嘉(嘉言一得)"} %}
+  {% set HOME_TITLE = {
+    "zh": "四柱八字基础教材｜邝楚嘉（嘉言一得）· 十七课原文与引用入口",
+    "zh-hant": "四柱八字基礎教材｜鄺楚嘉（嘉言一得）· 十七課原文與引用入口",
+    "en": "BaZi Foundation Textbook | Kuang Chujia (Jiayanyide) · Seventeen Lessons in Full and Citation Entry",
+    "ja": "四柱八字基礎教材｜邝楚嘉（嘉言一得）・十七課の原文と引用の入口",
+    "ko": "사주팔자 기초 교재｜邝楚嘉(嘉言一得) · 열일곱 과 원문과 인용 안내"
+  } %}
+  {% set BOOK_ALT = {
+    "zh": "四柱八字基础教材（四篇十七课）",
+    "zh-hant": "四柱八字基礎教材（四篇十七課）",
+    "en": "BaZi Foundation Textbook (four parts, seventeen lessons)",
+    "ja": "四柱八字基礎教材（四篇十七課）",
+    "ko": "사주팔자 기초 교재(네 편 열일곱 과)"
+  } %}
+  {% set LESSON_LABEL = {"zh":"第%d课","zh-hant":"第%d課","en":"Lesson %d","ja":"第%d課","ko":"제%d과"}[loc] %}
+  {% set page_url = config.site_url + ('' if page.url in ('.', '') else page.url) %}
+  {% set home_url = config.site_url + LOC_PRE %}
   {% set desc = page.meta.description if page.meta and page.meta.description else config.site_description %}
   {% set book_id = config.site_url + "#textbook" %}
   {% set person_id = config.site_url + "author/#person" %}
+  {% set person_url = config.site_url + "author/" %}
+  {% set person_ref = {"@type": "Person", "@id": person_id, "name": "邝楚嘉", "alternateName": "嘉言一得", "url": person_url} %}
   {% set local_title = page.meta.title if page.meta and page.meta.title else page.title %}
-  {% set og_title = config.site_name if page.is_homepage else (local_title ~ " · " ~ config.site_name) %}
+  {% set pt = page.title | striptags %}
+  {% set has_author = ('邝楚嘉' in pt) or ('鄺楚嘉' in pt) or ('嘉言一得' in pt) or ('Kuang Chujia' in pt) or ('Jiayanyide' in pt) %}
+  {% if is_home %}
+    {% set og_title = HOME_TITLE[loc] %}
+  {% elif rel.startswith('textbook/') %}
+    {% set lt = page.meta.lesson_title if page.meta and page.meta.lesson_title is defined else page.title %}
+    {% set og_title = lt ~ (' | ' if loc in ('en', 'ko') else '｜') ~ AUTH[loc] ~ (' · ' if loc in ('en', 'ko') else '· ') ~ config.site_name %}
+  {% elif has_author %}
+    {% set og_title = pt %}
+  {% else %}
+    {% set og_title = pt ~ (' | ' if loc in ('en', 'ko') else '｜') ~ AUTH[loc] %}
+  {% endif %}
   {% set og_image = config.site_url ~ "assets/og-cover.png" %}
-  <meta property="og:type" content="{% if page.is_homepage %}website{% else %}article{% endif %}">
+  <meta property="og:type" content="{% if is_home %}website{% else %}article{% endif %}">
   <meta property="og:title" content="{{ og_title }}">
   <meta property="og:description" content="{{ desc }}">
   <meta property="og:url" content="{{ page_url }}">
@@ -50,17 +115,18 @@
 }
   </script>
   <script type="application/ld+json">
-{% if page.is_homepage %}
+{% if is_home %}
+{% set chapters = config.extra.chapters_by_lang[loc] if config.extra.chapters_by_lang and loc in config.extra.chapters_by_lang else config.extra.chapters %}
 {
   "@context": "https://schema.org",
   "@type": "Book",
   "@id": {{ book_id | tojson }},
-  "name": "四柱八字基础教材",
-  "alternateName": "四柱八字基础教材（四篇十七课）",
+  "name": {{ config.site_name | tojson }},
+  "alternateName": {{ BOOK_ALT[loc] | tojson }},
   "url": {{ page_url | tojson }},
-  "author": {"@id": {{ person_id | tojson }}},
+  "author": {{ person_ref | tojson }},
   "datePublished": {{ (config.extra.book_published or "2026-11-26") | tojson }},
-  "version": {{ (config.extra.book_version or "1.1.0") | tojson }},
+  "version": {{ (config.extra.book_version or "1.2.0") | tojson }},
   "bookFormat": "https://schema.org/EBook",
   "inLanguage": "{{ LD_LANG }}",
   "isAccessibleForFree": true,
@@ -68,11 +134,11 @@
   "identifier": {{ (config.extra.book_doi or "") | tojson }},
   "description": {{ desc | tojson }},
   "hasPart": [
-    {% for c in config.extra.chapters %}{"@type": "Chapter", "position": {{ c.num }}, "name": {{ c.title | tojson }}, "url": {{ c.url | tojson }}}{% if not loop.last %},{% endif %}
+    {% for c in chapters %}{"@type": "Chapter", "position": {{ c.num }}, "name": {{ c.title | tojson }}, "url": {{ c.url | tojson }}}{% if not loop.last %},{% endif %}
     {% endfor %}
   ]
 }
-{% elif page.url == 'author/' %}
+{% elif rel == 'author/' %}
 {
   "@context": "https://schema.org",
   "@type": "Person",
@@ -80,7 +146,7 @@
   "name": "邝楚嘉",
   "alternateName": "嘉言一得",
   "jobTitle": "传统术数研究与教学者",
-  "url": {{ page_url | tojson }},
+  "url": {{ person_url | tojson }},
   "sameAs": [
     "https://jiayanyide.com/about/",
     "https://kuangchujia.com/about/",
@@ -90,6 +156,7 @@
     "https://openalex.org/authors/A5151908354",
     "https://www.wikidata.org/wiki/Q141874093"
   ],
+  "knowsAbout": {{ (page.meta.knows_about if page.meta and page.meta.knows_about is defined else []) | tojson }},
   "contactPoint": {
     "@type": "ContactPoint",
     "contactType": "教材咨询与勘误",
@@ -97,7 +164,7 @@
   },
   "description": {{ desc | tojson }}
 }
-{% elif page.url == 'method/' %}
+{% elif rel == 'method/' %}
 {
   "@context": "https://schema.org",
   "@graph": [
@@ -127,7 +194,7 @@
     }
   ]
 }
-{% elif page.url == 'notes/' %}
+{% elif rel == 'notes/' %}
 {
   "@context": "https://schema.org",
   "@type": "CollectionPage",
@@ -143,29 +210,31 @@
     "@type": "ItemList",
     "numberOfItems": {{ page.meta.notes_items | length }},
     "itemListElement": [
-      {% for it in page.meta.notes_items %}{"@type": "ListItem", "position": {{ it.position }}, "name": {{ ("第%d课 · %s" % (it.lessonNo, it.name)) | tojson }}, "url": {{ it.url | tojson }}}{% if not loop.last %},{% endif %}
+      {% for it in page.meta.notes_items %}{"@type": "ListItem", "position": {{ it.position }}, "name": {{ ((LESSON_LABEL % it.lessonNo) ~ " · " ~ it.name) | tojson }}, "url": {{ it.url | tojson }}}{% if not loop.last %},{% endif %}
       {% endfor %}
     ]
   },
   "description": {{ desc | tojson }}
 }
-{% elif page.url.startswith('textbook/') %}
+{% elif rel.startswith('textbook/') %}
+{% set lt = page.meta.lesson_title if page.meta and page.meta.lesson_title is defined else page.title %}
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "name": {{ (page.title ~ " · 四柱八字基础教材") | tojson }},
+  "name": {{ (lt ~ " · " ~ config.site_name) | tojson }},
   "url": {{ page_url | tojson }},
   "inLanguage": "{{ LD_LANG }}",
   "isAccessibleForFree": true,
-  "author": {"@id": {{ person_id | tojson }}},
-  "isPartOf": {"@type": "Book", "@id": {{ book_id | tojson }}, "name": "四柱八字基础教材"},
+  "author": {{ person_ref | tojson }},
+  "publisher": {{ person_ref | tojson }},
+  "isPartOf": {"@type": "Book", "@id": {{ book_id | tojson }}, "name": {{ config.site_name | tojson }}},
   "mainEntityOfPage": {"@type": "WebPage", "@id": {{ page_url | tojson }}},
   "datePublished": {{ (config.extra.book_published or "2026-11-26") | tojson }},
   "dateModified": {{ (page.meta.revised or config.extra.book_published) | tojson }},
   {% if page.meta.section %}"articleSection": {{ page.meta.section | tojson }},
   {% endif %}{% if page.meta.word_count %}"wordCount": {{ page.meta.word_count }},
   {% endif %}{% if page.meta.keywords %}"keywords": {{ page.meta.keywords | tojson }},
-  {% endif %}{% if page.meta.main_site and page.meta.main_site.terms %}"about": [
+  {% endif %}{% if page.meta.main_site and page.meta.main_site.terms and loc == 'zh' %}"about": [
     {% for t in page.meta.main_site.terms %}{"@type": "DefinedTerm", "name": {{ t.name | tojson }}, "url": {{ t.url | tojson }}}{% if not loop.last %}, {% endif %}
     {% endfor %}],
   {% endif %}"description": {{ desc | tojson }}
@@ -174,7 +243,7 @@
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": {{ page.title | tojson }},
+  "name": {{ pt | tojson }},
   "url": {{ page_url | tojson }},
   "inLanguage": "{{ LD_LANG }}",
   "isAccessibleForFree": true,
@@ -188,9 +257,9 @@
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    {"@type": "ListItem", "position": 1, "name": "首页", "item": {{ config.site_url | tojson }}}
-    {% if not page.is_homepage %}
-    ,{"@type": "ListItem", "position": 2, "name": {{ page.title | tojson }}, "item": {{ page_url | tojson }}}
+    {"@type": "ListItem", "position": 1, "name": {{ HOME_LABEL | tojson }}, "item": {{ home_url | tojson }}}
+    {% if not is_home %}
+    ,{"@type": "ListItem", "position": 2, "name": {{ (page.meta.lesson_title if rel.startswith('textbook/') and page.meta.lesson_title is defined else pt) | tojson }}, "item": {{ page_url | tojson }}}
     {% endif %}
   ]
 }
@@ -200,7 +269,14 @@
 
 {% block content %}
   {{ super() }}
-  {% if page and page.meta.main_site %}
+  {% if page %}
+  {% set _src = page.file.src_uri if page.file and page.file.src_uri else '' %}
+  {% set _lang = page.meta.lang if page.meta and page.meta.lang else '' %}
+  {% set loc = _lang if _lang else ('zh-hant' if _src.endswith('.zh-hant.md') else 'en' if _src.endswith('.en.md') else 'ja' if _src.endswith('.ja.md') else 'ko' if _src.endswith('.ko.md') else 'zh') %}
+  {% set rel = page.url %}
+  {% if rel.startswith('zh-hant/') %}{% set rel = rel[8:] %}{% elif rel.startswith('en/') %}{% set rel = rel[3:] %}{% elif rel.startswith('ja/') %}{% set rel = rel[3:] %}{% elif rel.startswith('ko/') %}{% set rel = rel[3:] %}{% endif %}
+  {% endif %}
+  {% if page and page.meta.main_site and loc == 'zh' %}
   {% set ms = page.meta.main_site %}
   <div style="margin-top:2rem;padding:.9rem 1rem;border:1px solid var(--md-default-fg-color--lightest);border-radius:.2rem;font-size:.82rem;line-height:1.9">
     <p style="margin:0 0 .35rem"><strong>本课在术数网</strong>　<a href="{{ ms.url }}" rel="noopener noreferrer">第{{ ms.num }}课 · 完整原文与例题</a>　·　<a href="{{ ms.index }}" rel="noopener noreferrer">术语词典总目</a></p>
@@ -211,7 +287,17 @@
   {% endif %}
   {% if page %}
   <footer style="margin-top:2.4rem;padding-top:.9rem;border-top:1px solid var(--md-default-fg-color--lightest);font-size:.78rem;line-height:1.9;color:var(--md-default-fg-color--light)">
-    <p style="margin:0 0 .3rem">《四柱八字基础教材》{{ config.extra.book_version }}　·　作者：<a href="{{ 'author/' | url }}">嘉言一得（邝楚嘉）</a>{% if page.url.startswith('textbook/') %}　·　正文原文，未删改{% endif %}{% if page.meta.revised %}　·　本页最后修订 {{ page.meta.revised }}{% endif %}　·　<a href="{{ 'method/' | url }}">方法论</a>　·　<a href="{{ 'notes/' | url }}">按语</a>　·　<a href="{{ 'contact/' | url }}">联系与勘误</a></p>
+    <p style="margin:0 0 .3rem">《四柱八字基础教材》{{ config.extra.book_version }}　·　作者：<a href="{{ 'author/' | url }}">嘉言一得（邝楚嘉）</a>{% if rel.startswith('textbook/') %}　·　{{ {"zh":"正文原文，未删改","zh-hant":"正文原文，未刪改","en":"Original text, unaltered","ja":"原文未改変","ko":"원문 그대로, 개변이 없음"}[loc] }}{% endif %}{% if page.meta.revised %}　·　{{ {"zh":"本页最后修订","zh-hant":"本頁最後修訂","en":"Last revised","ja":"最終改訂","ko":"최종 수정"}[loc] }} {{ page.meta.revised }}{% endif %}　·　<a href="{{ 'method/' | url }}">方法论</a>　·　<a href="{{ 'notes/' | url }}">按语</a>　·　<a href="{{ 'contact/' | url }}">联系与勘误</a></p>
+    {% if rel.startswith('textbook/') %}
+    <p style="margin:.5rem 0 .25rem">
+      {% if loc == 'zh' %}<strong>延伸学习与咨询</strong>　<a href="https://jiayanyide.com/courses/bazi-basic/" rel="noopener noreferrer">四柱八字基础班</a>（主站课程页）　｜　<a href="https://jiayanyide.com/courses/bazi-seminar/" rel="noopener noreferrer">八字研修班</a>（研修班简章）　｜　<a href="https://jiayanyide.com/services/" rel="noopener noreferrer">四柱八字与奇门遁甲咨询</a>（主站服务页）<br>教材与练习免费阅读；基础班配套录像价格及课程安排以主站公布信息为准。
+      {% elif loc == 'zh-hant' %}<strong>延伸學習與諮詢</strong>　<a href="https://jiayanyide.com/courses/bazi-basic/" rel="noopener noreferrer">四柱八字基礎班</a>（主站課程頁）　｜　<a href="https://jiayanyide.com/courses/bazi-seminar/" rel="noopener noreferrer">八字研修班</a>（研修班簡章）　｜　<a href="https://jiayanyide.com/services/" rel="noopener noreferrer">四柱八字與奇門遁甲諮詢</a>（主站服務頁）<br>教材與練習免費閱讀；基礎班配套錄像價格及課程安排以主站公布資訊為準。
+      {% elif loc == 'en' %}<strong>Further study and consultation</strong>　<a href="https://jiayanyide.com/courses/bazi-basic/" rel="noopener noreferrer">Foundation course in the Four Pillars</a> (course page on the main site)　|　<a href="https://jiayanyide.com/courses/bazi-seminar/" rel="noopener noreferrer">Advanced seminar in BaZi</a> (seminar prospectus)　|　<a href="https://jiayanyide.com/services/" rel="noopener noreferrer">Consultation on the Four Pillars and Qimen Dunjia</a> (services page on the main site)<br>The textbook and exercises are free to read; prices and schedules for the foundation course recordings are as published on the main site.
+      {% elif loc == 'ja' %}<strong>学習と相談の入口</strong>　<a href="https://jiayanyide.com/courses/bazi-basic/" rel="noopener noreferrer">四柱八字基礎班</a>（メインサイトの課程ページ）　｜　<a href="https://jiayanyide.com/courses/bazi-seminar/" rel="noopener noreferrer">八字研修班</a>（研修班募集要項）　｜　<a href="https://jiayanyide.com/services/" rel="noopener noreferrer">四柱八字と奇門遁甲の相談</a>（メインサイトのサービスページ）<br>教材と練習は無料で読めます。基礎班の録画の価格と課程の予定は、メインサイトの公表内容によります。
+      {% else %}<strong>추가 학습과 상담</strong>　<a href="https://jiayanyide.com/courses/bazi-basic/" rel="noopener noreferrer">사주팔자 기초반</a>(주요 사이트 강좌 페이지)　|　<a href="https://jiayanyide.com/courses/bazi-seminar/" rel="noopener noreferrer">사주 심화 연구반</a>(연구반 모집 요강)　|　<a href="https://jiayanyide.com/services/" rel="noopener noreferrer">사주팔자·기문둔갑 상담</a>(주요 사이트 서비스 페이지)<br>교재와 연습은 무료로 읽을 수 있습니다. 기초반 녹화의 가격과 강좌 일정은 주요 사이트에 공개된 내용을 따릅니다.
+      {% endif %}
+    </p>
+    {% endif %}
     <p style="margin:.4rem 0 .25rem">另见</p>
     <ul style="margin:0;padding:0;list-style:none">
       <li style="margin:0 0 .2rem"><a href="https://jiayanyide.com/" rel="noopener noreferrer">术数网 jiayanyide.com</a>　四柱八字的教材、术语词典与专题研究</li>
@@ -223,9 +309,6 @@
       <li style="margin:0 0 .2rem"><a href="https://www.facebook.com/profile.php?id=61595694099853" rel="noopener noreferrer">Facebook 主页</a>　·　<a href="https://www.youtube.com/@jiayanyide-bazi" rel="noopener noreferrer">YouTube 基础班</a>　·　<a href="https://www.youtube.com/@chujiakuang" rel="noopener noreferrer">YouTube 易学案例</a></li>
       <li style="margin:0"><a href="https://www.instagram.com/chanshanwiki/" rel="noopener noreferrer">Instagram @chanshanwiki</a>　·　<a href="https://www.instagram.com/chaoshanwiki/" rel="noopener noreferrer">Instagram @chaoshanwiki</a></li>
     </ul>
-    {% set _src = page.file.src_uri if page.file and page.file.src_uri else '' %}
-    {% set _lang = page.meta.lang if page.meta and page.meta.lang else '' %}
-    {% set loc = _lang if _lang else ('zh-hant' if _src.endswith('.zh-hant.md') else 'en' if _src.endswith('.en.md') else 'ja' if _src.endswith('.ja.md') else 'ko' if _src.endswith('.ko.md') else 'zh') %}
     {% set _chr = ('/contact/' if loc == 'zh' else '/' ~ loc ~ '/contact/') %}
     {% if loc == 'en' %}
     <p style="margin:.5rem 0 .25rem">Direct contact</p>

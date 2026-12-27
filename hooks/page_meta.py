@@ -2,7 +2,8 @@
 
 十七课的 description／主站对应页／相关词条在构建期注入 page.meta，模板从
 page.meta 读取；正文文件的字节只承载教材原文与编者导读，元数据不落盘到正文，
-免得一改元数据就把正文哈希改动。
+免得一改元数据就把正文哈希改动。四语课页的 description 与关键词按各语自然
+表达维护（description 在各自 front matter，关键词在本文件的 KEYWORDS_I18N）。
 
 v1.0.0 的逐件 SHA256 基线存 SHA256SUMS-v1.0.0.txt（对应 Zenodo 归档版本）；
 SHA256SUMS.txt 记录当前文件的哈希。
@@ -45,40 +46,42 @@ TERMS = {
 }
 
 # 每课：description；主站课次；相关词条 slug
+# description 以作者与书名起头，所嵌长尾词均经「词表检索结果.tsv」逐词核对，
+# 只在教材 17 课原文或站内既有页面出现过的词才写入（未命中的复合词不用）。
 LESSONS = {
-    "L01": ("八字由年、月、日、时四柱干支组成。本课介绍命与运的关系、周易与八字的源流、主要门派与典籍，并说明十七课的学习路线。",
+    "L01": ("邝楚嘉（嘉言一得）《四柱八字基础教材》第1课 概论：什么是八字？本课先分清公历、农历与干支历三种记时，再讲命与运的关系、周易与八字的源流、主要门派与典籍，并排出十七课的学习路线图。",
             1, ["sizhu", "rizhu"]),
-    "L02": ("阴阳学说、四象与五行学说是全书的地基。这一课讲五行的生克次序、四象的来路，以及「一体多面」为何要在不同维度下分别看。",
+    "L02": ("邝楚嘉（嘉言一得）《四柱八字基础教材》第2课 阴阳五行：讲阴阳学说与阴阳的四大规律、四象理论、五行学说的特性与五行生克关系，并列出「一体多面」总论。",
             2, ["yinyang", "wuxing"]),
-    "L03": ("十天干的类象与属性、天干生克、天干与方位季节和人体部位的对应，以及天干五合的成合条件。理解天干，是读十神与格局的前一步。",
+    "L03": ("邝楚嘉（嘉言一得）《四柱八字基础教材》第3课 天干及五合：十天干类象与属性逐一讲起，接着讲天干生克、天干与方位季节及人体部位的对应，最后说清天干五合的成合条件与合绊、合化。",
             3, ["tiangan"]),
-    "L04": ("十二地支的五行与阴阳属性、与四季方位时辰的对应、四孟四正四库的分组、六十甲子的构成、地支藏干与地支生克。",
+    "L04": ("邝楚嘉（嘉言一得）《四柱八字基础教材》第4课 地支：十二地支的阴阳与五行属性、与四季方位时辰的对应、四孟四正四库的分组、六十甲子、地支藏干与地支生克。",
             4, ["dizhi", "canggan"]),
-    "L05": ("本课讲六合、六冲、六害、三合局、会局与三刑的构成条件及作用差别，帮助理解地支组合及其对命局结构的影响。",
+    "L05": ("邝楚嘉（嘉言一得）《四柱八字基础教材》第5课 地支关系：本课讲六合、六冲、六害、三合局与半合、拱合、会合、三刑、相破的构成条件及作用差别，帮助理解地支组合及其对命局结构的影响。",
             5, ["dizhi"]),
-    "L06": ("干支纪年如何起算、纪月为何以节气换月而不按农历初一、纪日与纪时的推算方法，附完整排盘示例与大运排法。这一课把年月日时推成四柱干支，为后续命局分析建立排盘基础。",
+    "L06": ("邝楚嘉（嘉言一得）《四柱八字基础教材》第6课 八字排法：干支纪年如何起算、干支纪月为何以节气换月而不按农历初一、干支纪日与干支纪时的推算，五虎遁与时干推算，附完整排盘示例、大运排法与小运排法。",
             6, ["sizhu", "rizhu", "canggan"]),
-    "L07": ("长生十二宫的定义与十二个阶段，各阶段的力量对比，以及十天干在十二宫中的具体状态。用于衡量天干在某一地支上的实际力量。",
+    "L07": ("邝楚嘉（嘉言一得）《四柱八字基础教材》第7课 长生十二宫：长生十二宫的定义与十二宫各阶段、力量对比、四长生、四帝旺、四墓库，以及十天干在十二宫中的状态与长生十二宫表。",
             7, []),
-    "L08": ("日干如何确定、五行生克如何转化为十神，以及十神之间的生克关系。十神是八字分析的基本语言，先掌握排法，再学习类象。",
+    "L08": ("邝楚嘉（嘉言一得）《四柱八字基础教材》第8课 十神排法：先定日干，再按天干的同性与异性、五行与日干的生克关系逐一定出十神，附十神排法速查表与十神生克关系。",
             8, ["shishen", "rizhu"]),
-    "L09": ("正官、七杀、正偏财、印绶、食神的类象。同一个十神在不同位置、不同组合下含义会变，本课只讲基本象义，不急于下断语。",
+    "L09": ("邝楚嘉（嘉言一得）《四柱八字基础教材》第9课 十神类象：正官、七杀、正偏财、印绶、食神、伤官、比肩、劫财的类象逐类讲解，每类列定义、多维类象与实战判断，并归纳五大经典矛盾。",
             9, ["shishen", "zhengguan", "qisha", "zhengcai", "piancai"]),
-    "L10": ("禄、刃、月劫的概念，通根与透干的分别，八字分析的基本次序，四吉神与四凶神的划分。这一课建立组合分析的框架。",
+    "L10": ("邝楚嘉（嘉言一得）《四柱八字基础教材》第10课 十神组合（一）：立组合分析的框架——禄、刃与月劫，通根与透干，八字分析的三大步骤，以及四吉神与四凶神的划分。",
             10, ["shishen", "zhengguan"]),
-    "L11": ("食神、财星、正官、印绶四吉神的类象与宜忌，讲清同一本体在不同组合下结论为何不同，是十神配合的第一组。",
+    "L11": ("邝楚嘉（嘉言一得）《四柱八字基础教材》第11课 十神组合（二）：食神类象、财星类象、正官类象、印绶类象四吉神的宜忌，讲清同一本体在不同组合下结论为何不同。",
             11, ["zhengguan", "zhengcai", "piancai", "jishen"]),
-    "L12": ("伤官、禄、刃、七杀等凶神的类象与宜忌，并说明凶神逆用的思路，以及制化得当与否对组合分析的影响。",
+    "L12": ("邝楚嘉（嘉言一得）《四柱八字基础教材》第12课 十神组合（三）：伤官类象、禄刃类象、七杀类象四凶神的宜忌，并说明四凶神逆用的思路与制化得当与否对组合分析的影响。",
             12, ["qisha", "shishen"]),
-    "L13": ("十神在学业、事业、婚姻三个领域的具体取用：看哪些十神、在哪个位置看、怎样与岁运合看。属应用性质的练习课。",
+    "L13": ("邝楚嘉（嘉言一得）《四柱八字基础教材》第13课 十神实战：十神在学业、事业、婚姻三个领域的取用——各看哪些十神、在哪个位置看、怎样与岁运合看，附职业方向速查。",
             13, ["shishen"]),
-    "L14": ("八字流派总览、自党与异党的划分、旺衰与强弱的区别、取用神的四大类型、得令得地得势的判据，以及用神忌神喜神仇神闲神的定义。",
+    "L14": ("邝楚嘉（嘉言一得）《四柱八字基础教材》第14课 旺衰抑扶：八字流派总览、自党与异党、旺衰与强弱的区别、取用神的四大类型（扶抑用神、调候用神、通关用神、病药用神）、得令、得地与得势的判据，以及用神、忌神、喜神、仇神、闲神的定义。",
             14, ["yongshen", "geju"]),
-    "L15": ("旺衰判断的三大标准，身旺与身弱各自的判据与宜忌。旺衰不是给命局打分，而是决定取用方向。",
+    "L15": ("邝楚嘉（嘉言一得）《四柱八字基础教材》第15课 旺衰的用法：旺衰判断的三大标准，身旺与身弱各自的判据与宜忌——身旺宜抑、身旺忌扶，身弱宜扶、身弱忌抑。旺衰不是给命局打分，而是决定取用方向。",
             15, ["yongshen"]),
-    "L16": ("吉神、中性、凶神三类神煞，以及神煞运用的原则：以格局与旺衰为主，神煞为辅，不作单断依据。",
+    "L16": ("邝楚嘉（嘉言一得）《四柱八字基础教材》第16课 神煞：吉神类、中性、凶神类神煞的逐项讲解，以及神煞运用的原则——以格局与旺衰为主，神煞为辅，不作单断依据。",
             16, ["jishen"]),
-    "L17": ("原局、大运、流年三者的关系，大运吉凶的判断，流年与大运如何合看，附岁运的具体用法示例。全课的收束。",
+    "L17": ("邝楚嘉（嘉言一得）《四柱八字基础教材》第17课 大运流年：原局、大运、流年三者的关系，大运吉凶的判断，流年与大运如何合看，附岁运的具体用法与课程结语。",
             17, []),
 }
 
@@ -113,12 +116,147 @@ PARTS = [
     ("第四篇 实战篇", 13, 17),
 ]
 
+# 四语的篇名（JSON-LD articleSection／hasPart 的 part 用），按篇序号 0—3。
+PART_LABELS = {
+    "zh": ["第一篇 入门篇", "第二篇 操作篇", "第三篇 十神篇", "第四篇 实战篇"],
+    "zh-hant": ["第一篇 入門篇", "第二篇 操作篇", "第三篇 十神篇", "第四篇 實戰篇"],
+    "en": ["Part 1 · Foundations", "Part 2 · Working the Chart",
+           "Part 3 · The Ten Gods", "Part 4 · Applied Reading"],
+    "ja": ["第一篇 入門篇", "第二篇 操作篇", "第三篇 十神篇", "第四篇 実戦篇"],
+    "ko": ["제1편 입문편", "제2편 조작편", "제3편 십신편", "제4편 실전편"],
+}
+
+LOCALES = ("zh", "zh-hant", "en", "ja", "ko")
+LOCALE_PREFIX = {"zh": "", "zh-hant": "zh-hant/", "en": "en/", "ja": "ja/", "ko": "ko/"}
+LOCALE_SUFFIX = {"zh": "", "zh-hant": ".zh-hant", "en": ".en", "ja": ".ja", "ko": ".ko"}
+
+
+def _part_index(num):
+    for i, (_name, lo, hi) in enumerate(PARTS):
+        if lo <= num <= hi:
+            return i
+    return 0
+
 
 def _part_of(num):
     for name, lo, hi in PARTS:
         if lo <= num <= hi:
             return name
     return ""
+
+
+# 中文课页关键词（术语＋长尾），逐词经原文核对；未命中的复合词（如「三合局成立条件」
+# 「真太阳时排盘」）不收，改列原文实有词（「三合局」「排盘」「八字排盘」等）。
+KEYWORDS = {
+    "textbook/L01/": ["四柱八字", "八字", "四柱", "命与运", "干支历", "正官逻辑学"],
+    "textbook/L02/": ["阴阳五行", "阴阳学说", "五行学说", "五行生克", "四象理论", "一体多面"],
+    "textbook/L03/": ["天干", "天干类象", "天干生克", "天干五合", "合绊与合化"],
+    "textbook/L04/": ["地支", "十二地支", "地支藏干", "六十甲子", "四孟四正四库", "地支生克"],
+    "textbook/L05/": ["六合", "六冲", "六害", "三合局", "半合", "拱合", "三刑", "相破"],
+    "textbook/L06/": ["八字排盘", "排盘", "干支纪年", "干支纪月", "干支纪日", "干支纪时", "五虎遁", "大运排法"],
+    "textbook/L07/": ["长生十二宫", "十二宫", "长生十二宫表", "四长生", "四帝旺", "四墓库"],
+    "textbook/L08/": ["十神", "日干", "十神排法", "十神生克", "十神排法速查表"],
+    "textbook/L09/": ["十神类象", "正官类象", "七杀类象", "正偏财类象", "印绶类象", "食神类象", "伤官类象"],
+    "textbook/L10/": ["十神组合", "通根", "透干", "月劫", "四吉神", "四凶神"],
+    "textbook/L11/": ["四吉神", "食神类象", "财星类象", "正官类象", "印绶类象"],
+    "textbook/L12/": ["四凶神", "伤官类象", "禄刃类象", "七杀类象", "逆用"],
+    "textbook/L13/": ["十神实战", "学业", "事业", "婚姻", "职业方向"],
+    "textbook/L14/": ["旺衰抑扶", "旺衰", "强弱", "自党与异党", "取用神",
+                      "扶抑用神", "调候用神", "通关用神", "病药用神", "得令", "得地", "得势"],
+    "textbook/L15/": ["旺衰判断", "身旺", "身弱", "从强", "旺衰的用法"],
+    "textbook/L16/": ["神煞", "天乙贵人", "文昌", "驿马", "桃花", "空亡", "羊刃"],
+    "textbook/L17/": ["大运", "流年", "岁运", "原局", "大运吉凶", "流年与大运"],
+}
+
+# 四语课页关键词：逐词在该课译文里逐字可查（英文不分大小写），不用中文词硬译。
+KEYWORDS_I18N = {
+    "zh-hant": {
+        "L01": ["八字", "命與運", "善易者不卜", "學習路線圖", "八字門派與典籍"],
+        "L02": ["陰陽學說", "四象理論", "五行學說", "一體多面"],
+        "L03": ["天干", "天干類象", "天干生克", "天干五合"],
+        "L04": ["地支", "地支藏干", "六十甲子", "地支生克"],
+        "L05": ["六合", "六沖", "六害", "三合局", "三刑", "相破"],
+        "L06": ["干支紀年", "干支紀月", "干支紀日", "干支紀時", "八字排法", "大運的排法"],
+        "L07": ["長生十二宮", "十二宮各階段", "力量對比", "十天干"],
+        "L08": ["十神", "日干（日元）", "十神排法", "十神生克關係"],
+        "L09": ["十神類象", "正官類象", "七殺（偏官）類象", "正偏財類象", "印綬類象", "傷官類象"],
+        "L10": ["祿、刃與月劫", "通根與透干", "四吉神與四凶神"],
+        "L11": ["食神類象", "財星類象", "正官類象", "印綬類象"],
+        "L12": ["傷官類象", "祿刃類象", "七殺類象", "四凶神之逆用"],
+        "L13": ["學業", "事業", "婚姻", "十神"],
+        "L14": ["旺衰", "自黨與異黨", "取用神", "得令、得地、得勢", "用神"],
+        "L15": ["旺衰判斷", "身旺", "身弱", "從強"],
+        "L16": ["神煞", "天乙貴人", "文昌", "驛馬", "空亡"],
+        "L17": ["大運", "流年", "歲運", "原局"],
+    },
+    "en": {
+        "L01": ["eight characters", "four pillars", "fate and luck", "Zhouyi", "schools and texts"],
+        "L02": ["yin and yang", "four images", "five phases", "one body, many faces"],
+        "L03": ["ten stems", "generation and check", "five combinations", "stems and the body"],
+        "L04": ["branches", "sixty pairs", "hidden stems", "four beginnings", "generation and check"],
+        "L05": ["six harmonies", "six clashes", "six harms", "triple harmonies", "three punishments"],
+        "L06": ["stem and branch", "solar terms", "setting out a chart", "luck cycles", "small cycles"],
+        "L07": ["twelve stages", "twelve stages of growth and decline", "balance of force", "ten stems"],
+        "L08": ["ten gods", "day stem", "five relations", "same polarity and different polarity"],
+        "L09": ["ten gods", "direct officer", "seven killings", "seal", "eating god", "wounding officer"],
+        "L10": ["lu, the blade and the month rob", "rooting and showing", "four fortunate", "four unlucky"],
+        "L11": ["eating god", "wealth", "direct officer", "seal", "one substance, different combinations"],
+        "L12": ["wounding officer", "lu and the blade", "seven killings", "the four unlucky turned round"],
+        "L13": ["study", "career", "marriage", "ten gods"],
+        "L14": ["schools of the eight characters", "own party", "other party", "useful god",
+                "season, ground and company", "adverse"],
+        "L15": ["strength", "strong self", "weak self", "three standards", "what suits a strong self"],
+        "L16": ["fortunate stars", "neutral stars", "fierce stars", "principle for using the stars"],
+        "L17": ["luck cycle", "the chart, the luck and the year", "judging the year with the luck", "worked cases"],
+    },
+    "ja": {
+        "L01": ["八字", "命と運", "周易", "学習ロードマップ", "四柱"],
+        "L02": ["陰陽学説", "四象理論", "五行学説", "一体多面"],
+        "L03": ["天干", "天干の類象", "天干の生剋", "天干の五合"],
+        "L04": ["地支", "六十甲子", "地支蔵干", "地支の生剋"],
+        "L05": ["六合", "六沖", "六害", "三合局", "三刑"],
+        "L06": ["干支紀年", "干支紀月", "干支紀日", "干支紀時", "八字の排法", "大運の排法"],
+        "L07": ["長生十二宮", "十二宮", "十天干"],
+        "L08": ["十神", "日干", "十神の排法", "十神の生剋関係"],
+        "L09": ["十神類象", "正官類象", "七殺（偏官）類象", "正偏財類象", "印綬類象"],
+        "L10": ["通根と透干", "四吉神", "四凶神", "月劫"],
+        "L11": ["食神類象", "財星類象", "正官類象", "印綬類象"],
+        "L12": ["傷官類象", "禄刃類象", "七殺類象", "四凶神"],
+        "L13": ["学業", "事業", "婚姻", "十神"],
+        "L14": ["旺衰", "自党と異党", "用神", "得令", "得地", "得勢"],
+        "L15": ["旺衰判断", "身旺", "身弱"],
+        "L16": ["神煞", "吉神類の神煞", "中性の神煞", "凶神類の神煞"],
+        "L17": ["原局", "大運", "流年", "歳運"],
+    },
+    "ko": {
+        "L01": ["사주", "명과 운", "주역", "학습 로드맵"],
+        "L02": ["음양학설", "사상이론", "오행학설", "일체다면"],
+        "L03": ["천간", "천간 유상", "천간 생극", "천간 오합"],
+        "L04": ["지지", "육십갑자", "지지 장간", "지지 생극"],
+        "L05": ["육합", "육충", "육해", "삼합국", "삼형"],
+        "L06": ["간지 기년", "간지 기월", "간지 기일", "간지 기시", "사주 세우기", "대운 세우기"],
+        "L07": ["장생십이궁", "십이궁", "십천간"],
+        "L08": ["십신", "일간", "십신 배열법", "십신 생극 관계"],
+        "L09": ["십신유상", "정관유상", "칠살유상", "정편재유상", "인수유상"],
+        "L10": ["사길신과 사흉신", "통근", "투간", "월겁"],
+        "L11": ["식신유상", "재성유상", "정관유상", "인수유상"],
+        "L12": ["상관유상", "록인유상", "칠살유상", "사흉신의 역용"],
+        "L13": ["학업", "사업", "혼인", "십신"],
+        "L14": ["왕쇠", "자당과 이당", "용신", "득령", "득지", "득세"],
+        "L15": ["왕쇠 판단", "신왕", "신약"],
+        "L16": ["신살", "길신류 신살", "중성 신살", "흉신류 신살"],
+        "L17": ["원국", "대운", "유년", "세운"],
+    },
+}
+
+# Person.knowsAbout：作者确实涉及的专业领域，按各语既有用词。
+KNOWS_ABOUT = {
+    "zh": ["四柱八字", "十神", "子平格局", "奇门遁甲"],
+    "zh-hant": ["四柱八字", "十神", "子平格局", "奇門遁甲"],
+    "en": ["BaZi", "ten gods", "Ziping pattern analysis", "Qimen Dunjia"],
+    "ja": ["四柱八字", "十神", "子平格局", "奇門遁甲"],
+    "ko": ["사주팔자", "십신", "자평 격국", "기문둔갑"],
+}
 
 
 def _build():
@@ -133,12 +271,22 @@ def _build():
             "terms": [{"name": TERMS[s], "url": "%s%s/" % (GLOSSARY, s)} for s in term_list],
             "index": GLOSSARY_INDEX,
         }
-        keys[url] = [TERMS[s] for s in term_list]
+        keys[url] = list(KEYWORDS.get(url, []))
     desc.update(EXTRA)
     return desc, main, keys
 
 
 DESCRIPTIONS, MAIN_SITE, KEYWORDS = _build()
+
+
+def _split_locale(url):
+    """把页面 url 拆成 (语种, 去前缀的相对 url)。"""
+    for loc in ("zh-hant", "en", "ja", "ko"):
+        if url == loc + "/":
+            return loc, ""
+        if url.startswith(loc + "/"):
+            return loc, url[len(loc) + 1:]
+    return "zh", url
 
 
 def _git_date(path):
@@ -199,9 +347,29 @@ def _notes_items(md, base):
     return items
 
 
+def _fm_title(path):
+    """读一个课页译文 front matter 里的 title（没有则返回空串）。"""
+    try:
+        with open(path, encoding="utf-8") as f:
+            t = f.read()
+    except OSError:
+        return ""
+    if not t.startswith("---"):
+        return ""
+    fm = t.split("---", 2)[1]
+    for line in fm.split("\n"):
+        if line.startswith("title:"):
+            v = line[len("title:"):].strip()
+            if len(v) >= 2 and v[0] == '"' and v[-1] == '"':
+                v = v[1:-1]
+            return v
+    return ""
+
+
 def on_config(config):
     """把全书的章节清单与版本信息挂到 config.extra，模板与 JSON-LD 共用。"""
     base = config["site_url"]
+    docs_dir = config["docs_dir"]
     chapters = []
     for i in range(1, 18):
         lid = "L%02d" % i
@@ -213,6 +381,24 @@ def on_config(config):
             "description": DESCRIPTIONS["textbook/%s/" % lid],
         })
     config["extra"]["chapters"] = chapters
+
+    # 四语章节表（hasPart 的 name/url 用各语课页自己的 title，不把中文标题带进译文页）
+    by_lang = {"zh": chapters}
+    for loc in ("zh-hant", "en", "ja", "ko"):
+        lst = []
+        pre = LOCALE_PREFIX[loc]
+        for i in range(1, 18):
+            lid = "L%02d" % i
+            src = os.path.join(docs_dir, "textbook", lid + LOCALE_SUFFIX[loc] + ".md")
+            title = _fm_title(src) or ("第%d课 %s" % (i, TITLES[lid]))
+            lst.append({
+                "num": i,
+                "title": title,
+                "url": "%s%stextbook/%s/" % (base, pre, lid),
+                "part": PART_LABELS[loc][_part_index(i)],
+            })
+        by_lang[loc] = lst
+    config["extra"]["chapters_by_lang"] = by_lang
     config["extra"]["book_version"] = VERSION
     config["extra"]["book_published"] = PUBLISHED
     config["extra"]["book_doi"] = DOI
@@ -220,23 +406,28 @@ def on_config(config):
 
 
 def on_page_context(context, page, config, nav):
-    url = page.url
-    d = DESCRIPTIONS.get(url)
-    if d and not page.meta.get("description"):
+    loc, rel = _split_locale(page.url)
+    d = DESCRIPTIONS.get(rel)
+    if d and not page.meta.get("description") and loc == "zh":
         page.meta["description"] = d
-    if url in MAIN_SITE:
-        page.meta["main_site"] = MAIN_SITE[url]
-        page.meta["keywords"] = "、".join(KEYWORDS.get(url, []))
-        num = MAIN_SITE[url]["num"]
+    if rel in MAIN_SITE:
+        page.meta["main_site"] = MAIN_SITE[rel]
+        num = MAIN_SITE[rel]["num"]
+        page.meta["keywords"] = list(KEYWORDS_I18N.get(loc, {}).get("L%02d" % num) or KEYWORDS.get(rel, []))
         page.meta["lesson_no"] = num
-        page.meta["section"] = _part_of(num)
+        page.meta["section"] = PART_LABELS[loc][_part_index(num)]
+        if not page.meta.get("lesson_title"):
+            page.meta["lesson_title"] = page.meta.get("title") or ("第%d课 %s" % (num, TITLES["L%02d" % num]))
     # 字数与修订日：JSON-LD 的 wordCount／dateModified 与页脚可见日期共用。
     page.meta["word_count"] = _word_count(page.markdown or "")
     page.meta["revised"] = _git_date(page.file.abs_src_path)
-    if url == "notes/":
+    if rel == "notes/":
         page.meta["notes_items"] = _notes_items(page.markdown or "", config["site_url"])
-    if url == "method/":
+    if rel == "method/":
         page.meta["definition"] = YITI_DUOMIAN
+    page.meta["locale"] = loc
+    page.meta["rel_url"] = rel
+    page.meta["knows_about"] = KNOWS_ABOUT[loc]
     return context
 
 
@@ -288,8 +479,8 @@ def on_post_build(config):
     L = []
     L.append("# 四柱八字基础教材")
     L.append("")
-    L.append("> 邝楚嘉（嘉言一得）著，基础班四篇十七课、12+万字，2026 年 11 月发布，现行 v1.2.0，"
-             "DOI 10.5281/zenodo.24549949。教材原文、无答案练习与结构化附录在此免费公开阅读。")
+    L.append("> 邝楚嘉（嘉言一得）著，基础班四篇十七课、12+万字，2026 年发布，现行 v%s，"
+             "DOI 10.5281/zenodo.24549949。教材原文、无答案练习与结构化附录在此免费公开阅读。" % VERSION)
     L.append("")
     L.append("本站是《四柱八字基础教材》的单一内容源。正文为作者自撰，逐课原文未删改。"
              "内容属传统命理理论，书中的判断与推演是该体系内部的结论，不宣称已获现代科学确证，"
@@ -408,7 +599,7 @@ def on_post_build(config):
         "url": base,
         "type": "home",
         "title": "四柱八字基础教材",
-        "description": DESCRIPTIONS.get("", "四篇十七课、12+万字的四柱八字基础教材，含无答案练习与结构化附录。"),
+        "description": DESCRIPTIONS.get("", "邝楚嘉（嘉言一得）《四柱八字基础教材》四篇十七课、12+万字的在线阅读与引用入口。"),
     })
     for url, kind, title in (
         ("exercises/", "exercises", "练习说明"),
