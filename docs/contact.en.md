@@ -1,6 +1,6 @@
 ---
 lang: en
-description: "Contact details for textbook questions, corrections and course enquiries: email chirca@163.com, WeChat jiayanyide and a QR code. No purchase, payment or enrolment entry, and no individual fate readings or charting requests."
+description: "Contact details for textbook questions, corrections and course enquiries: email chirca@163.com, WeChat jiayanyide, QR codes for the Jiayanyide WeChat Official Account, and WhatsApp +64 20 4022 9060. No purchase, payment or enrolment entry, and no individual fate readings or charting requests."
 ---
 
 # Contact and Corrections
@@ -13,13 +13,30 @@ The textbook, exercises and appendices can all be studied on your own; no need t
 
 Corrections are best sent by email, so that you can attach the original passage, a screenshot and the proposed change.
 
-**WeChat**: jiayanyide
+### WeChat
 
-The nickname is "Jiayanyide", in Jieyang, Guangdong. Scanning the code and searching for the WeChat ID reach the same account.
+**Personal WeChat**: jiayanyide (nickname "Jiayanyide", Jieyang, Guangdong). Searching the WeChat ID and scanning the code reach the same account.
 
-![WeChat QR code: Jiayanyide](assets/wechat-contact.png)
+**WeChat Official Account**: 嘉言一得 (Jiayanyide). Scan the code to follow.
 
-When adding, please state your purpose, for example "textbook correction" or "lesson 14, strength and decline", so that we can tell you apart.
+<div class="wx-cards">
+<figure class="wx-card">
+<img src="/assets/wechat-friend.png" alt="Personal WeChat QR code: Jiayanyide" width="200" height="200" loading="lazy">
+<figcaption><strong>Add me as a friend</strong><span>Scan with WeChat to add "Kuang Chujia · Jiayanyide"</span></figcaption>
+</figure>
+<figure class="wx-card">
+<img src="/assets/wechat-official.png" alt="WeChat Official Account QR code: Jiayanyide" width="200" height="200" loading="lazy">
+<figcaption><strong>Follow the Official Account</strong><span>Scan with WeChat to follow "嘉言一得"</span></figcaption>
+</figure>
+</div>
+
+When adding on WeChat, please state your purpose, for example "textbook correction" or "lesson 14, strength and decline", so that we can tell you apart.
+
+### WhatsApp
+
+**WhatsApp**: +64 20 4022 9060
+
+[Start a chat on WhatsApp](https://wa.me/642040229060).
 
 ## What you can ask
 

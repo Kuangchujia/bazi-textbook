@@ -1,5 +1,5 @@
 ---
-description: 教材交流、内容勘误与课程咨询的联系方式：邮箱 chirca@163.com、微信 jiayanyide 与二维码。本站不设购买、支付或报名入口，也不受理个案批命与排盘请求。
+description: 教材交流、内容勘误与课程咨询的联系方式：邮箱 chirca@163.com、微信 jiayanyide、微信公众号「嘉言一得」的二维码与 WhatsApp +64 20 4022 9060。本站不设购买、支付或报名入口，也不受理个案批命与排盘请求。
 ---
 
 # 联系与勘误
@@ -12,13 +12,30 @@ description: 教材交流、内容勘误与课程咨询的联系方式：邮箱 
 
 勘误建议走邮箱，便于附上原文、截图和改法。
 
-**微信**：jiayanyide
+### 微信
 
-昵称「嘉言一得」，地区广东 揭阳。扫码与搜索微信号是同一个号。
+**个人微信**：jiayanyide（昵称「嘉言一得」，地区广东 揭阳）。扫码与搜索微信号是同一个号。
 
-![微信二维码：嘉言一得](assets/wechat-contact.png)
+**微信公众号**：嘉言一得。扫码关注。
 
-添加时请备注来意，比如「教材勘误」或「第 14 课旺衰」，便于分辨。
+<div class="wx-cards">
+<figure class="wx-card">
+<img src="/assets/wechat-friend.png" alt="个人微信二维码：嘉言一得" width="200" height="200" loading="lazy">
+<figcaption><strong>添加我的好友</strong><span>微信扫码添加「邝楚嘉·嘉言一得」</span></figcaption>
+</figure>
+<figure class="wx-card">
+<img src="/assets/wechat-official.png" alt="微信公众号二维码：嘉言一得" width="200" height="200" loading="lazy">
+<figcaption><strong>关注公众号</strong><span>微信扫码关注「嘉言一得」</span></figcaption>
+</figure>
+</div>
+
+添加微信时请备注来意，比如「教材勘误」或「第 14 课旺衰」，便于分辨。
+
+### WhatsApp
+
+**WhatsApp**：+64 20 4022 9060
+
+可在 WhatsApp 中[直接发起对话](https://wa.me/642040229060)。
 
 ## 能问什么
 

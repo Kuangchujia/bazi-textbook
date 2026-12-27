@@ -1,6 +1,6 @@
 ---
 lang: ja
-description: "教材の交流、内容の勘誤、課程相談の連絡先：メール chirca@163.com、WeChat jiayanyide とQRコード。当サイトには購入・決済・申込の入口はなく、個別の批命・排盤の依頼も受け付けません。"
+description: "教材の交流、内容の勘誤、課程相談の連絡先：メール chirca@163.com、WeChat jiayanyide、WeChat公式アカウント「嘉言一得」のQRコード、WhatsApp +64 20 4022 9060。当サイトには購入・決済・申込の入口はなく、個別の批命・排盤の依頼も受け付けません。"
 ---
 
 # 連絡と勘誤
@@ -13,13 +13,30 @@ description: "教材の交流、内容の勘誤、課程相談の連絡先：メ
 
 勘誤はメールでのご連絡をおすすめします。原文、スクリーンショット、修正方法を添えやすいためです。
 
-**WeChat**：jiayanyide
+### WeChat
 
-ニックネームは「嘉言一得」、所在地は広東省掲陽です。QRコードを読み取る場合も、WeChat IDで検索する場合も同じアカウントです。
+**個人WeChat**：jiayanyide（ニックネーム「嘉言一得」、所在地は広東省掲陽）。QRコードの読み取りでも、WeChat IDで検索しても同じアカウントです。
 
-![WeChatのQRコード：嘉言一得](assets/wechat-contact.png)
+**WeChat公式アカウント**：嘉言一得。QRコードを読み取ってフォローしてください。
 
-追加するときは用件を明記してください。たとえば「教材の勘誤」や「第14課の旺衰」など。判別しやすくなります。
+<div class="wx-cards">
+<figure class="wx-card">
+<img src="/assets/wechat-friend.png" alt="個人WeChatのQRコード：嘉言一得" width="200" height="200" loading="lazy">
+<figcaption><strong>友だち追加</strong><span>WeChatで読み取り「邝楚嘉・嘉言一得」を追加</span></figcaption>
+</figure>
+<figure class="wx-card">
+<img src="/assets/wechat-official.png" alt="WeChat公式アカウントのQRコード：嘉言一得" width="200" height="200" loading="lazy">
+<figcaption><strong>公式アカウントをフォロー</strong><span>WeChatで読み取り「嘉言一得」をフォロー</span></figcaption>
+</figure>
+</div>
+
+WeChatで追加するときは用件を明記してください。たとえば「教材の勘誤」や「第14課の旺衰」など。判別しやすくなります。
+
+### WhatsApp
+
+**WhatsApp**：+64 20 4022 9060
+
+[WhatsAppでチャットを始める](https://wa.me/642040229060)。
 
 ## 尋ねられること
 

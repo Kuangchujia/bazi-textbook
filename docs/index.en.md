@@ -64,3 +64,20 @@ The stem-branch time reckoning used in the textbook has a calendrical relationsh
 The textbook belongs to traditional fate theory; its judgements and deductions are conclusions internal to that system and are not claimed to have been confirmed by modern science. This site offers material for academic discussion and teaching only; it does not involve specific fortune-telling services and does not constitute medical, legal or investment advice.
 
 The original text of the textbook is unaltered; appendix data and self-written scripts are licensed each under its own terms, at different tiers, and are not merged into one licence. Open reading does not mean open copyright; reproduction, adaptation and commercial use are governed separately by the licences listed in the table above.
+
+## Contact the author
+
+Scan with WeChat to add me as a friend or to follow the Official Account; you can also write by email or reach out on WhatsApp.
+
+<div class="wx-cards">
+<figure class="wx-card">
+<img src="/assets/wechat-friend.png" alt="Personal WeChat QR code: Jiayanyide" width="200" height="200" loading="lazy">
+<figcaption><strong>Add me as a friend</strong><span>Scan with WeChat to add "Kuang Chujia · Jiayanyide"</span></figcaption>
+</figure>
+<figure class="wx-card">
+<img src="/assets/wechat-official.png" alt="WeChat Official Account QR code: Jiayanyide" width="200" height="200" loading="lazy">
+<figcaption><strong>Follow the Official Account</strong><span>Scan with WeChat to follow "嘉言一得"</span></figcaption>
+</figure>
+</div>
+
+Email: chirca@163.com　·　WhatsApp: [+64 20 4022 9060](https://wa.me/642040229060)　·　For more channels and errata notes, see [Contact and corrections](contact.md).

@@ -63,3 +63,20 @@ description: "邝楚嘉（嘉言一得）の基礎班教材『四柱八字基礎
 教材は伝統的な命理理論に属し、書中の判断と推演はその体系内部の結論であって、現代科学によって確認されたとは主張しません。当サイトは学術的な議論と教材のみを提供し、具体的な吉凶占卜サービスは行わず、医学・法律・投資の助言も構成しません。
 
 教材原文は削除・改変されていません。付録データと自作スクリプトはそれぞれ所属するライセンスに基づき、階層が異なるため一つのライセンスに統合されません。公開閲覧は著作権の公開を意味せず、転載、翻案、商業利用は上表のライセンスに従って個別に適用されます。
+
+## 著者への連絡
+
+WeChatでQRコードを読み取り、友だち追加または公式アカウントのフォローができます。メールやWhatsAppでも連絡できます。
+
+<div class="wx-cards">
+<figure class="wx-card">
+<img src="/assets/wechat-friend.png" alt="個人WeChatのQRコード：嘉言一得" width="200" height="200" loading="lazy">
+<figcaption><strong>友だち追加</strong><span>WeChatで読み取り「邝楚嘉・嘉言一得」を追加</span></figcaption>
+</figure>
+<figure class="wx-card">
+<img src="/assets/wechat-official.png" alt="WeChat公式アカウントのQRコード：嘉言一得" width="200" height="200" loading="lazy">
+<figcaption><strong>公式アカウントをフォロー</strong><span>WeChatで読み取り「嘉言一得」をフォロー</span></figcaption>
+</figure>
+</div>
+
+メール：chirca@163.com　·　WhatsApp：[+64 20 4022 9060](https://wa.me/642040229060)　·　その他の連絡経路と勘誤の説明は[連絡と勘誤](contact.md)へ。

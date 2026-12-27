@@ -1,6 +1,6 @@
 ---
 lang: zh-hant
-description: "教材交流、內容勘誤與課程諮詢的聯繫方式：郵箱 chirca@163.com、微信 jiayanyide 與二維碼。本站不設購買、支付或報名入口，也不受理個案批命與排盤請求。"
+description: "教材交流、內容勘誤與課程諮詢的聯繫方式：郵箱 chirca@163.com、微信 jiayanyide、微信公眾號「嘉言一得」的二維碼與 WhatsApp +64 20 4022 9060。本站不設購買、支付或報名入口，也不受理個案批命與排盤請求。"
 ---
 
 # 聯繫與勘誤
@@ -13,13 +13,30 @@ description: "教材交流、內容勘誤與課程諮詢的聯繫方式：郵箱
 
 勘誤建議走郵箱，便於附上原文、截圖和改法。
 
-**微信**：jiayanyide
+### 微信
 
-暱稱「嘉言一得」，地區廣東 揭陽。掃碼與搜索微信號是同一個號。
+**個人微信**：jiayanyide（暱稱「嘉言一得」，地區廣東 揭陽）。掃碼與搜索微信號是同一個號。
 
-![微信二維碼：嘉言一得](assets/wechat-contact.png)
+**微信公眾號**：嘉言一得。掃碼關注。
 
-添加時請備註來意，比如「教材勘誤」或「第 14 課旺衰」，便於分辨。
+<div class="wx-cards">
+<figure class="wx-card">
+<img src="/assets/wechat-friend.png" alt="個人微信二維碼：嘉言一得" width="200" height="200" loading="lazy">
+<figcaption><strong>添加我的好友</strong><span>微信掃碼添加「鄺楚嘉·嘉言一得」</span></figcaption>
+</figure>
+<figure class="wx-card">
+<img src="/assets/wechat-official.png" alt="微信公眾號二維碼：嘉言一得" width="200" height="200" loading="lazy">
+<figcaption><strong>關注公眾號</strong><span>微信掃碼關注「嘉言一得」</span></figcaption>
+</figure>
+</div>
+
+添加微信時請備註來意，比如「教材勘誤」或「第 14 課旺衰」，便於分辨。
+
+### WhatsApp
+
+**WhatsApp**：+64 20 4022 9060
+
+可在 WhatsApp 中[直接發起對話](https://wa.me/642040229060)。
 
 ## 能問什麼
 

@@ -1,6 +1,6 @@
 ---
 lang: ko
-description: "교재·연습·부록 관련 문의, 내용 정오, 강좌 상담의 연락처(이메일 chirca@163.com, 위챗 jiayanyide, QR코드). 구매·결제·신청 창구와 개인 사례 판명 접수는 하지 않습니다."
+description: "교재·연습·부록 관련 문의, 내용 정오, 강좌 상담의 연락처: 이메일 chirca@163.com, 위챗 jiayanyide, 위챗 공식계정 「嘉言一得」 QR코드, WhatsApp +64 20 4022 9060. 구매·결제·신청 창구와 개인 사례 판명 접수는 하지 않습니다."
 ---
 
 # 연락과 정오(正誤)
@@ -13,13 +13,30 @@ description: "교재·연습·부록 관련 문의, 내용 정오, 강좌 상담
 
 정오(訂正) 제안은 이메일이 편합니다. 원문, 스크린샷, 수정 방법을 함께 붙일 수 있습니다.
 
-**위챗**: jiayanyide
+### 위챗
 
-닉네임은 「嘉言一得」, 지역은 광동 게양입니다. QR코드를 스캔하거나 위챗 ID로 검색하거나 같은 계정입니다.
+**개인 위챗**: jiayanyide (닉네임 「嘉言一得」, 지역 광동 게양). QR코드를 스캔하거나 위챗 ID로 검색하거나 같은 계정입니다.
 
-![위챗 QR코드: 嘉言一得](assets/wechat-contact.png)
+**위챗 공식계정**: 嘉言一得. QR코드를 스캔하여 팔로우하세요.
 
-추가할 때는 「교재 정오」나 「제14과 왕쇠」처럼 오신 이유를 적어 주세요. 구분하기 쉽습니다.
+<div class="wx-cards">
+<figure class="wx-card">
+<img src="/assets/wechat-friend.png" alt="개인 위챗 QR코드: 嘉言一得" width="200" height="200" loading="lazy">
+<figcaption><strong>친구 추가</strong><span>위챗으로 스캔하여 「邝楚嘉·嘉言一得」 추가</span></figcaption>
+</figure>
+<figure class="wx-card">
+<img src="/assets/wechat-official.png" alt="위챗 공식계정 QR코드: 嘉言一得" width="200" height="200" loading="lazy">
+<figcaption><strong>공식계정 팔로우</strong><span>위챗으로 스캔하여 「嘉言一得」 팔로우</span></figcaption>
+</figure>
+</div>
+
+위챗 추가 시 「교재 정오」나 「제14과 왕쇠」처럼 오신 이유를 적어 주세요. 구분하기 쉽습니다.
+
+### WhatsApp
+
+**WhatsApp**: +64 20 4022 9060
+
+[WhatsApp에서 채팅 시작](https://wa.me/642040229060).
 
 ## 무엇을 물을 수 있나
 

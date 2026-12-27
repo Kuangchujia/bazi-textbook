@@ -63,3 +63,20 @@ description: "邝楚嘉(嘉言一得) 기초반 교재 원문의 단일 콘텐�
 교재는 전통적인 명리 이론에 속하며, 책 속의 판단과 추론은 그 체계 내부의 결론으로, 현대 과학의 확인을 받았다고 주장하지 않습니다. 이 사이트는 학술 토론과 교육 자료만 제공하며, 구체적인 길흉 점복 서비스는 다루지 않고, 의학·법률·투자 조언도 구성하지 않습니다.
 
 교재 원문은 삭제하거나 고치지 않았습니다. 부록 데이터와 자체 제작 스크립트는 각각 소속 라이선스에 따라 허가되며, 계층이 달라 하나의 라이선스로 합치지 않습니다. 공개 열람은 저작권의 공개를 뜻하지 않으며, 전재·개작·상업적 이용은 위 표의 라이선스에 따라 각각 적용됩니다.
+
+## 저자에게 연락
+
+위챗으로 QR코드를 스캔하여 친구 추가 또는 공식계정 팔로우를 할 수 있습니다. 이메일과 WhatsApp으로도 연락할 수 있습니다.
+
+<div class="wx-cards">
+<figure class="wx-card">
+<img src="/assets/wechat-friend.png" alt="개인 위챗 QR코드: 嘉言一得" width="200" height="200" loading="lazy">
+<figcaption><strong>친구 추가</strong><span>위챗으로 스캔하여 「邝楚嘉·嘉言一得」 추가</span></figcaption>
+</figure>
+<figure class="wx-card">
+<img src="/assets/wechat-official.png" alt="위챗 공식계정 QR코드: 嘉言一得" width="200" height="200" loading="lazy">
+<figcaption><strong>공식계정 팔로우</strong><span>위챗으로 스캔하여 「嘉言一得」 팔로우</span></figcaption>
+</figure>
+</div>
+
+이메일: chirca@163.com　·　WhatsApp: [+64 20 4022 9060](https://wa.me/642040229060)　·　더 많은 연락 경로와 정오 안내는 [연락과 정오](contact.md) 참고.

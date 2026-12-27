@@ -139,17 +139,48 @@
   }
 }
 
-/* ── 五、联系页二维码 ─────────────────────────────────────────── */
+/* ── 五、微信二维码卡片（联系页与首页） ───────────────────────── */
 
-/* 源图 700×700，页面只显示 200px：留出 3 倍像素给高分屏，也不占版面。
- * alt 已写明「微信二维码：嘉言一得」，无图时文字仍可读。 */
-.md-typeset img[src$="wechat-contact.png"] {
+/* 两张码并排：个人微信 708×708、公众号 591×591，页面最多显示 200px：
+ * 留足高分屏像素，也不占版面。窄屏时两卡缩到各占一半、仍并排。
+ * alt 已写明码的用途，无图时文字仍可读。 */
+.md-typeset .wx-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem 1.4rem;
+  margin: 1.2em 0 .8em;
+}
+
+.md-typeset .wx-card {
+  flex: 1 1 140px;
+  max-width: 210px;
+  margin: 0;
+  text-align: center;
+  font-size: .72rem;
+  line-height: 1.7;
+  color: var(--md-default-fg-color--light);
+}
+
+.md-typeset .wx-card img {
   display: block;
-  width: 200px;
-  max-width: 100%;
+  width: 100%;
+  max-width: 200px;
   height: auto;
-  margin: 1.4em auto .6em;
+  margin: 0 auto .55em;
   border-radius: .2rem;
+  /* 深色模式下码底仍为白，保证可扫。 */
+  background: #fff;
+}
+
+.md-typeset .wx-card figcaption strong {
+  display: block;
+  font-size: .78rem;
+  color: var(--md-default-fg-color);
+}
+
+.md-typeset .wx-card figcaption span {
+  display: block;
 }
 
 /* ── 六、语言入口可见文字 ─────────────────────────────────────── */

@@ -63,3 +63,20 @@ description: "鄺楚嘉（嘉言一得）基礎班四篇十七課、12+萬字。
 教材屬傳統命理理論，書中的判斷與推演是該體系內部的結論，不宣稱已獲現代科學確證。本站只提供學術討論與教學材料，不涉及具體吉凶佔卜服務，也不構成醫學、法律或投資建議。
 
 教材原文未刪改；附錄數據與自編腳本各自按所屬許可授權，層級不同，不合成一個許可。開放閱讀不等於開放版權，轉載、改編與商業使用按上表所列許可分別適用。
+
+## 聯絡作者
+
+微信掃碼可添加好友或關注公眾號；也可以發郵件或透過 WhatsApp 聯繫。
+
+<div class="wx-cards">
+<figure class="wx-card">
+<img src="/assets/wechat-friend.png" alt="個人微信二維碼：嘉言一得" width="200" height="200" loading="lazy">
+<figcaption><strong>添加我的好友</strong><span>微信掃碼添加「鄺楚嘉·嘉言一得」</span></figcaption>
+</figure>
+<figure class="wx-card">
+<img src="/assets/wechat-official.png" alt="微信公眾號二維碼：嘉言一得" width="200" height="200" loading="lazy">
+<figcaption><strong>關注公眾號</strong><span>微信掃碼關注「嘉言一得」</span></figcaption>
+</figure>
+</div>
+
+郵箱：chirca@163.com　·　WhatsApp：[+64 20 4022 9060](https://wa.me/642040229060)　·　更多渠道與勘誤說明見[聯繫與勘誤](contact.md)。

@@ -73,3 +73,20 @@ description: 邝楚嘉（嘉言一得）《四柱八字基础教材》四篇十�
 教材属传统命理理论，书中的判断与推演是该体系内部的结论，不宣称已获现代科学确证。本站只提供学术讨论与教学材料，不涉及具体吉凶占卜服务，也不构成医学、法律或投资建议。
 
 教材原文未删改；附录数据与自编脚本各自按所属许可授权，层级不同，不合成一个许可。开放阅读不等于开放版权，转载、改编与商业使用按上表所列许可分别适用。
+
+## 联系作者
+
+微信扫码可添加好友或关注公众号；也可以发邮件或通过 WhatsApp 联系。
+
+<div class="wx-cards">
+<figure class="wx-card">
+<img src="/assets/wechat-friend.png" alt="个人微信二维码：嘉言一得" width="200" height="200" loading="lazy">
+<figcaption><strong>添加我的好友</strong><span>微信扫码添加「邝楚嘉·嘉言一得」</span></figcaption>
+</figure>
+<figure class="wx-card">
+<img src="/assets/wechat-official.png" alt="微信公众号二维码：嘉言一得" width="200" height="200" loading="lazy">
+<figcaption><strong>关注公众号</strong><span>微信扫码关注「嘉言一得」</span></figcaption>
+</figure>
+</div>
+
+邮箱：chirca@163.com　·　WhatsApp：[+64 20 4022 9060](https://wa.me/642040229060)　·　更多渠道与勘误说明见[联系与勘误](contact.md)。
