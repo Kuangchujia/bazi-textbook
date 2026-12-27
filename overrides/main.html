@@ -223,11 +223,40 @@
       <li style="margin:0 0 .2rem"><a href="https://www.facebook.com/profile.php?id=61595694099853" rel="noopener noreferrer">Facebook 主页</a>　·　<a href="https://www.youtube.com/@jiayanyide-bazi" rel="noopener noreferrer">YouTube 基础班</a>　·　<a href="https://www.youtube.com/@chujiakuang" rel="noopener noreferrer">YouTube 易学案例</a></li>
       <li style="margin:0"><a href="https://www.instagram.com/chanshanwiki/" rel="noopener noreferrer">Instagram @chanshanwiki</a>　·　<a href="https://www.instagram.com/chaoshanwiki/" rel="noopener noreferrer">Instagram @chaoshanwiki</a></li>
     </ul>
+    {% set _src = page.file.src_uri if page.file and page.file.src_uri else '' %}
+    {% set _lang = page.meta.lang if page.meta and page.meta.lang else '' %}
+    {% set loc = _lang if _lang else ('zh-hant' if _src.endswith('.zh-hant.md') else 'en' if _src.endswith('.en.md') else 'ja' if _src.endswith('.ja.md') else 'ko' if _src.endswith('.ko.md') else 'zh') %}
+    {% if loc == 'en' %}
+    <p style="margin:.5rem 0 .25rem">Direct contact</p>
+    <ul style="margin:0;padding:0;list-style:none">
+      <li style="margin:0 0 .2rem"><a href="https://wa.me/642040229060" rel="noopener noreferrer">WhatsApp +64 20 4022 9060</a>　·　WeChat jiayanyide　·　WeChat Official Account "嘉言一得"</li>
+      <li style="margin:0">Personal WeChat and Official Account QR codes: see <a href="{{ 'contact/' | url }}">Contact and errata</a></li>
+    </ul>
+    {% elif loc == 'zh-hant' %}
+    <p style="margin:.5rem 0 .25rem">直接聯繫</p>
+    <ul style="margin:0;padding:0;list-style:none">
+      <li style="margin:0 0 .2rem"><a href="https://wa.me/642040229060" rel="noopener noreferrer">WhatsApp +64 20 4022 9060</a>　·　微信 jiayanyide　·　微信公眾號「嘉言一得」</li>
+      <li style="margin:0">個人微信與公眾號二維碼見<a href="{{ 'contact/' | url }}">聯繫與勘誤</a></li>
+    </ul>
+    {% elif loc == 'ja' %}
+    <p style="margin:.5rem 0 .25rem">直接連絡</p>
+    <ul style="margin:0;padding:0;list-style:none">
+      <li style="margin:0 0 .2rem"><a href="https://wa.me/642040229060" rel="noopener noreferrer">WhatsApp +64 20 4022 9060</a>　·　WeChat jiayanyide　·　WeChat公式アカウント「嘉言一得」</li>
+      <li style="margin:0">個人WeChatと公式アカウントのQRコードは<a href="{{ 'contact/' | url }}">連絡と勘誤</a>をご覧ください。</li>
+    </ul>
+    {% elif loc == 'ko' %}
+    <p style="margin:.5rem 0 .25rem">직접 연락</p>
+    <ul style="margin:0;padding:0;list-style:none">
+      <li style="margin:0 0 .2rem"><a href="https://wa.me/642040229060" rel="noopener noreferrer">WhatsApp +64 20 4022 9060</a>　·　위챗 jiayanyide　·　위챗 공식계정 「嘉言一得」</li>
+      <li style="margin:0">개인 위챗과 공식계정 QR코드는 <a href="{{ 'contact/' | url }}">연락 및 정오</a>에서 확인하세요.</li>
+    </ul>
+    {% else %}
     <p style="margin:.5rem 0 .25rem">直接联系</p>
     <ul style="margin:0;padding:0;list-style:none">
       <li style="margin:0 0 .2rem"><a href="https://wa.me/642040229060" rel="noopener noreferrer">WhatsApp +64 20 4022 9060</a>　·　微信 jiayanyide　·　微信公众号「嘉言一得」</li>
       <li style="margin:0">个人微信与公众号二维码见<a href="{{ 'contact/' | url }}">联系与勘误</a></li>
     </ul>
+    {% endif %}
   </footer>
   {% endif %}
 {% endblock %}
