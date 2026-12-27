@@ -70,12 +70,12 @@ WeChatでQRコードを読み取り、友だち追加または公式アカウン
 
 <div class="wx-cards">
 <figure class="wx-card">
-<img src="/assets/wechat-friend.png" alt="個人WeChatのQRコード：嘉言一得" width="200" height="200" loading="lazy">
-<figcaption><strong>友だち追加</strong><span>WeChatで読み取り「邝楚嘉・嘉言一得」を追加</span></figcaption>
-</figure>
-<figure class="wx-card">
 <img src="/assets/wechat-official.png" alt="WeChat公式アカウントのQRコード：嘉言一得" width="200" height="200" loading="lazy">
 <figcaption><strong>公式アカウントをフォロー</strong><span>WeChatで読み取り「嘉言一得」をフォロー</span></figcaption>
+</figure>
+<figure class="wx-card">
+<img src="/assets/wechat-friend.png" alt="個人WeChatのQRコード：嘉言一得" width="200" height="200" loading="lazy">
+<figcaption><strong>友だち追加</strong><span>WeChatで読み取り「邝楚嘉・嘉言一得」を追加</span></figcaption>
 </figure>
 </div>
 

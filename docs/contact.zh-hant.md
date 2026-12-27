@@ -21,12 +21,12 @@ description: "教材交流、內容勘誤與課程諮詢的聯繫方式：郵箱
 
 <div class="wx-cards">
 <figure class="wx-card">
-<img src="/assets/wechat-friend.png" alt="個人微信二維碼：嘉言一得" width="200" height="200" loading="lazy">
-<figcaption><strong>添加我的好友</strong><span>微信掃碼添加「鄺楚嘉·嘉言一得」</span></figcaption>
-</figure>
-<figure class="wx-card">
 <img src="/assets/wechat-official.png" alt="微信公眾號二維碼：嘉言一得" width="200" height="200" loading="lazy">
 <figcaption><strong>關注公眾號</strong><span>微信掃碼關注「嘉言一得」</span></figcaption>
+</figure>
+<figure class="wx-card">
+<img src="/assets/wechat-friend.png" alt="個人微信二維碼：嘉言一得" width="200" height="200" loading="lazy">
+<figcaption><strong>添加我的好友</strong><span>微信掃碼添加「鄺楚嘉·嘉言一得」</span></figcaption>
 </figure>
 </div>
 

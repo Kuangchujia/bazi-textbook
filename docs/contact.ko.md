@@ -21,12 +21,12 @@ description: "교재·연습·부록 관련 문의, 내용 정오, 강좌 상담
 
 <div class="wx-cards">
 <figure class="wx-card">
-<img src="/assets/wechat-friend.png" alt="개인 위챗 QR코드: 嘉言一得" width="200" height="200" loading="lazy">
-<figcaption><strong>친구 추가</strong><span>위챗으로 스캔하여 「邝楚嘉·嘉言一得」 추가</span></figcaption>
-</figure>
-<figure class="wx-card">
 <img src="/assets/wechat-official.png" alt="위챗 공식계정 QR코드: 嘉言一得" width="200" height="200" loading="lazy">
 <figcaption><strong>공식계정 팔로우</strong><span>위챗으로 스캔하여 「嘉言一得」 팔로우</span></figcaption>
+</figure>
+<figure class="wx-card">
+<img src="/assets/wechat-friend.png" alt="개인 위챗 QR코드: 嘉言一得" width="200" height="200" loading="lazy">
+<figcaption><strong>친구 추가</strong><span>위챗으로 스캔하여 「邝楚嘉·嘉言一得」 추가</span></figcaption>
 </figure>
 </div>
 

@@ -71,12 +71,12 @@ Scan with WeChat to add me as a friend or to follow the Official Account; you ca
 
 <div class="wx-cards">
 <figure class="wx-card">
-<img src="/assets/wechat-friend.png" alt="Personal WeChat QR code: Jiayanyide" width="200" height="200" loading="lazy">
-<figcaption><strong>Add me as a friend</strong><span>Scan with WeChat to add "Kuang Chujia · Jiayanyide"</span></figcaption>
-</figure>
-<figure class="wx-card">
 <img src="/assets/wechat-official.png" alt="WeChat Official Account QR code: Jiayanyide" width="200" height="200" loading="lazy">
 <figcaption><strong>Follow the Official Account</strong><span>Scan with WeChat to follow "嘉言一得"</span></figcaption>
+</figure>
+<figure class="wx-card">
+<img src="/assets/wechat-friend.png" alt="Personal WeChat QR code: Jiayanyide" width="200" height="200" loading="lazy">
+<figcaption><strong>Add me as a friend</strong><span>Scan with WeChat to add "Kuang Chujia · Jiayanyide"</span></figcaption>
 </figure>
 </div>
 

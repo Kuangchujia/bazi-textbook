@@ -20,12 +20,12 @@ description: 教材交流、内容勘误与课程咨询的联系方式：邮箱 
 
 <div class="wx-cards">
 <figure class="wx-card">
-<img src="/assets/wechat-friend.png" alt="个人微信二维码：嘉言一得" width="200" height="200" loading="lazy">
-<figcaption><strong>添加我的好友</strong><span>微信扫码添加「邝楚嘉·嘉言一得」</span></figcaption>
-</figure>
-<figure class="wx-card">
 <img src="/assets/wechat-official.png" alt="微信公众号二维码：嘉言一得" width="200" height="200" loading="lazy">
 <figcaption><strong>关注公众号</strong><span>微信扫码关注「嘉言一得」</span></figcaption>
+</figure>
+<figure class="wx-card">
+<img src="/assets/wechat-friend.png" alt="个人微信二维码：嘉言一得" width="200" height="200" loading="lazy">
+<figcaption><strong>添加我的好友</strong><span>微信扫码添加「邝楚嘉·嘉言一得」</span></figcaption>
 </figure>
 </div>
 
