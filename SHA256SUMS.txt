@@ -10,7 +10,6 @@ aa65142bb9dc39d10f6bfe6aa6119a58ec59714d1f62db5528ed5b654fdd3c25  docs/appendix-
 f25a4890aab84675af5665ae42323756db0135065efb8fb3faabe82a03e430b4  docs/appendix-data/bazi-shensha.csv (6014 bytes)
 33639d58069108e0dbc389fd8f61c26d68ddb6978758faae9888479d92638ec9  docs/appendix-data/bazi-shishen.csv (458 bytes)
 d0a107e91c482f2a6232caa3d391723a763d640790e7e503027bba841b4bc626  docs/assets/og-cover.png (45856 bytes)
-93dea8aebbea16a4f0c4233cdbb86a18f14b816542d68e6c9bc34c9a583451f5  docs/assets/wechat-contact.png (264767 bytes)
 a70a19e2e27466191685a0f82f9c9fe1d5997802d0756eacde3b243c2ea1ac80  docs/assets/wechat-friend.png (266942 bytes)
 154ebe5713e5d438eeac5880567a6d125e5862625187302e2b6762962b97aa72  docs/assets/wechat-official.png (87573 bytes)
 e24f0555092ee49704502f19d31dc4bd99c30762c58b6ed60f6d48c9209b2abb  docs/author.en.md (5429 bytes)
