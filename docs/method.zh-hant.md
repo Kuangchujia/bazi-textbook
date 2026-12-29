@@ -40,3 +40,7 @@ description: "一體多面，是指同一種太極之氣因動靜不同而分陰
 全部按語見[按語索引](notes.md)。
 
 術數網的[方法與理論](https://jiayanyide.com/method/)一頁，把八字放在奇門與現實信息之間，講三者如何分工。
+
+## 進階延伸
+
+格局在實戰推演中的完整次序，見術數網：[八字論命的八步：為何必須「先定格」，而不先論「身旺身弱」](https://jiayanyide.com/zh-hant/method/eight-steps/)（鄺楚嘉原創「子平格局八步分析法」）。

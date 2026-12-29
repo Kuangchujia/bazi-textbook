@@ -40,3 +40,7 @@ The three steps are a way of reading a chart, not a formula for judgements. Reac
 All notes are in the [index of notes](notes.md).
 
 The [method and theory](https://jiayanyide.com/method/) page on the Shushu site places the eight characters between Qi Men Dun Jia and real-world information and explains how the three divide the work.
+
+## Taking it further
+
+For how the pattern is placed back into the full order of practical deduction, see on jiayanyide.com: [The eight steps of BaZi reading: why fix the pattern first, rather than argue a strong or weak day master first?](https://jiayanyide.com/en/method/eight-steps/) — Chujia Kuang’s original “Ziping eight-step pattern analysis”.
